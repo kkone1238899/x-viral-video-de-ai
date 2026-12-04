@@ -6,7 +6,7 @@
 > 
 > Each entry answers two questions: what problem it solves (and who it's for), and how to make money with it.
 > 
-> Star counts verified via GitHub API on 2026-11-21. Continuously updated.
+> Star counts verified via GitHub API on 2026-12-04. Continuously updated.
 
 ## 条目
 
@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：自媒体洗稿 / 代写 / 账号代运营——按账号收代运营费，或按篇收爆文代写费。
 
-**来源**：[iniwap/AIWriteX](https://github.com/iniwap/AIWriteX) · ⭐2301 · 更新于 2026-11-20
+**来源**：[iniwap/AIWriteX](https://github.com/iniwap/AIWriteX) · ⭐2368 · 更新于 2026-12-03
 
 ### rudra496/StealthHumanizer
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：内容团队润色服务——接海外内容团队、跨境卖家的英文 listing/博客润色单，按量收费。
 
-**来源**：[rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) · ⭐228 · 更新于 2026-11-20
+**来源**：[rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) · ⭐246 · 更新于 2026-12-03
 
 ### lynote-ai/humanize-text
 
@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：把这条"结构改写"管线封装成自己的内容生产工具，对外提供 AI 内容人性化代处理服务；方法论全部公开，也可做成课程或咨询。
 
-**来源**：[lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text) · ⭐3522 · 更新于 2026-11-20
+**来源**：[lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text) · ⭐3469 · 更新于 2026-12-03
 
 ### Wechat-ggGitHub/chinese-ai-humanizer
 
@@ -60,7 +60,7 @@
 
 **怎么用它搞钱**：中文短视频口播代写 / 润色服务——把这个 skill 接进自己的 Agent 写稿管线，按条或按账号收润色费；"稿子不像 AI 写的"本身就是代运营的差异化卖点。
 
-**来源**：[Wechat-ggGitHub/chinese-ai-humanizer](https://github.com/Wechat-ggGitHub/chinese-ai-humanizer) · ⭐90 · 更新于 2026-11-17
+**来源**：[Wechat-ggGitHub/chinese-ai-humanizer](https://github.com/Wechat-ggGitHub/chinese-ai-humanizer) · ⭐91 · 更新于 2026-11-24
 
 ### ilien-dev/quiron
 
@@ -73,7 +73,7 @@
 
 **怎么用它搞钱**：给英文内容团队做"去 AI 味质检"——按篇提供"改写 + 人类度评分报告"，比单纯改写多一层可交付的证据；也可打包进英文内容代写服务里提价。
 
-**来源**：[ilien-dev/quiron](https://github.com/ilien-dev/quiron) · ⭐67 · 更新于 2026-11-20
+**来源**：[ilien-dev/quiron](https://github.com/ilien-dev/quiron) · ⭐69 · 更新于 2026-12-01
 
 ### sepia（@shenxiankk 去 AI 味写作 skill）
 
@@ -99,7 +99,7 @@
 
 **怎么用它搞钱**：接英文博客/脚本润色单——把"120 项检测报告"作为交付物，比纯改写多一层证据，单价更高。
 
-**来源**：[FeedHive/ai-slop-detector](https://github.com/FeedHive/ai-slop-detector) · ⭐112 · 更新于 2026-11-20 · [X 原帖 @SimonHoiberg](https://x.com/SimonHoiberg/status/2109612095763263987)
+**来源**：[FeedHive/ai-slop-detector](https://github.com/FeedHive/ai-slop-detector) · ⭐115 · 更新于 2026-12-01 · [X 原帖 @SimonHoiberg](https://x.com/SimonHoiberg/status/2109612095763263987)
 
 ### @Sukiea1008 个人风格去 AI 味闭环（AI 输出 → 精修 → 规则反哺）
 
@@ -152,7 +152,7 @@
 
 **怎么用它搞钱**：按号做"风格复现 + 去 AI 味"管线搭建服务；代写业务的差异化话术："稿子不像 AI 写的，还像你写的"。
 
-**来源**：[OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) · ⭐989 · 更新于 2026-11-20
+**来源**：[OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) · ⭐1026 · 更新于 2026-12-03
 
 ### lynote-ai/humanize-text-skill
 
@@ -165,7 +165,7 @@
 
 **怎么用它搞钱**：把检测 + 改写 skill 接进内容代运营管线；"去 AI 味质检报告"作为交付物，给代写服务提价。
 
-**来源**：[lynote-ai/humanize-text-skill](https://github.com/lynote-ai/humanize-text-skill) · ⭐245 · 更新于 2026-11-19
+**来源**：[lynote-ai/humanize-text-skill](https://github.com/lynote-ai/humanize-text-skill) · ⭐241 · 更新于 2026-11-30
 
 ## 收录标准
 
@@ -228,7 +228,7 @@
 
 **怎么用它搞钱**：接改稿单——"Wikipedia 级特征改写 + 明细报告"，5.6 万 star 的背书就是信任状；搭配个人写作样本做"风格定制去味"，溢价空间大。
 
-**来源**：[blader/humanizer](https://github.com/blader/humanizer) · ⭐71674 · MIT · 更新于 2026-11-21（star 与更新时间均经 API 核验） · X 推荐：[@mowangaih（2026-10-13）](https://x.com/mowangaih/status/2109831516062711913) · 原帖出处
+**来源**：[blader/humanizer](https://github.com/blader/humanizer) · ⭐76723 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 推荐：[@mowangaih（2026-10-13）](https://x.com/mowangaih/status/2109831516062711913) · 原帖出处
 
 ### Humanizer-zh（blader/humanizer 汉化版，专治中文 AI 腔）
 
@@ -241,7 +241,7 @@
 
 **怎么用它搞钱**：中文改稿服务 + 改动明细表当交付证据，按篇收费；打包进代写 / 代运营管线，改写前后对照表是天然信任状。
 
-**来源**：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) · ⭐23433 · MIT · 更新于 2026-11-21（star 与更新时间均经 API 核验） · X 推荐：[@XiaohuiAI666（2026-10-13）](https://x.com/XiaohuiAI666/status/2109875154763534593) · 原帖出处
+**来源**：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) · ⭐24315 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 推荐：[@XiaohuiAI666（2026-10-13）](https://x.com/XiaohuiAI666/status/2109875154763534593) · 原帖出处
 
 ## 投稿
 
@@ -338,7 +338,7 @@
 
 **怎么用它搞钱**：按手册给客户做"工具选型 + 工作流搭建"咨询，按次收费；手册里的场景分流表可直接改成自己的服务套餐（SEO 版 / 社媒版 / 学术版）。
 
-**来源**：[lynote-ai/best-humanizer-handbook](https://github.com/lynote-ai/best-humanizer-handbook) · ⭐364 · MIT · 更新于 2026-11-19
+**来源**：[lynote-ai/best-humanizer-handbook](https://github.com/lynote-ai/best-humanizer-handbook) · ⭐360 · MIT · 更新于 2026-12-02
 
 ### numen-tech/slopornot（Agent 用双 skill：改写 + 本地检测）
 
@@ -351,7 +351,7 @@
 
 **怎么用它搞钱**：给内容团队搭"改写 + 本地检测"Agent 插件包，按团队收搭建费；检测报告可作改稿服务的交付证据。
 
-**来源**：[numen-tech/slopornot](https://github.com/numen-tech/slopornot) · ⭐59 · MIT · 更新于 2026-11-18
+**来源**：[numen-tech/slopornot](https://github.com/numen-tech/slopornot) · ⭐62 · MIT · 更新于 2026-11-29
 
 ### @KobinFlow 自媒体流水线里的去味环节（黑名单自查 + 中英分流 + 流水线站位）
 
@@ -407,7 +407,7 @@
 
 **怎么用它搞钱**：中文代写 / 润色服务——把"保事实、只删套话"写进交付标准，按篇或按号收费，"改完可直接发"就是卖点。
 
-**来源**：[MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) · ⭐2725 · MIT · 更新于 2026-11-20 · X 原帖：[@realzoeus（2026-10-26）](https://x.com/realzoeus/status/2114614706174579068)
+**来源**：[MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) · ⭐2910 · MIT · 更新于 2026-12-03 · X 原帖：[@realzoeus（2026-10-26）](https://x.com/realzoeus/status/2114614706174579068)
 
 ### @KimYx0207 Humanizer 终轮改稿三步（功能更新稿场景）
 
@@ -434,7 +434,7 @@
 
 **怎么用它搞钱**：把"Gemini 导入 + 规则复述核对 + review/refactor + 终检四问"做成可交付的改稿工作流，帮客户或团队搭 Gemini 改稿管线，按次或按号收费。
 
-**来源**：[@maverick156239（2026-10-26，X Article）](https://x.com/maverick156239/status/2114628410882625784) · Sepia 上游：[Nanako0129/sepia](https://github.com/Nanako0129/sepia) · ⭐3913 · MIT · 更新于 2026-11-21；Sepia skill 本身本库已收录（@shenxiankk 条目），本条新意在 Gemini 导入实操，不重复收 skill 本体
+**来源**：[@maverick156239（2026-10-26，X Article）](https://x.com/maverick156239/status/2114628410882625784) · Sepia 上游：[Nanako0129/sepia](https://github.com/Nanako0129/sepia) · ⭐4020 · MIT · 更新于 2026-12-03；Sepia skill 本身本库已收录（@shenxiankk 条目），本条新意在 Gemini 导入实操，不重复收 skill 本体
 
 ### @Lonely__MH AI 写作去 AI 味四步法（口述想法 → 大纲 → 风格成稿 → 复查定稿）
 
@@ -460,7 +460,7 @@
 
 **怎么用它搞钱**：接"AI 味检测 + 最小改动精修"服务，检测报告 + 复测报告当交付证据；按号做"去 AI 味质检"打包进代写管线。
 
-**来源**：[@lieflat_3（2026-11-05，X Article）](https://x.com/lieflat_3/status/2118355780474937831) · Skill 开源：[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · ⭐8466 · CC BY-NC 4.0（LICENSE 文件直读确认，GitHub API 未识别） · 更新于 2026-11-21（star 与更新时间均经 API 核验）
+**来源**：[@lieflat_3（2026-11-05，X Article）](https://x.com/lieflat_3/status/2118355780474937831) · Skill 开源：[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · ⭐9575 · CC BY-NC 4.0（LICENSE 文件直读确认，GitHub API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### @27huff 把"AI 味"拆成 21 张规则卡（可视化调教法）
 
@@ -512,7 +512,7 @@
 
 **怎么用它搞钱**：中文代写"活人感"溢价；按号做"AI 写稿 + 活人感精修"打包服务。
 
-**来源**：[KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) · ⭐4684 · MIT · 更新于 2026-11-21（star 与更新时间均经 API 核验）
+**来源**：[KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) · ⭐4848 · MIT · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### theclaymethod/unslop
 
@@ -525,7 +525,7 @@
 
 **怎么用它搞钱**：英文代写 / 代运营的"去味 + 保真"质检环节；按 voice 定制改写服务。
 
-**来源**：[theclaymethod/unslop](https://github.com/theclaymethod/unslop) · ⭐1191 · 暂无 LICENSE（API 未识别） · 更新于 2026-11-20（star 与更新时间均经 API 核验）
+**来源**：[theclaymethod/unslop](https://github.com/theclaymethod/unslop) · ⭐1294 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### mshumer/unslop
 
@@ -538,7 +538,7 @@
 
 **怎么用它搞钱**：按领域定制"去味 skill"交付；接"AI 内容同质化诊断"单。
 
-**来源**：[mshumer/unslop](https://github.com/mshumer/unslop) · ⭐571 · MIT · 更新于 2026-11-20（star 与更新时间均经 API 核验）
+**来源**：[mshumer/unslop](https://github.com/mshumer/unslop) · ⭐575 · MIT · 更新于 2026-11-30（star 与更新时间均经 API 核验）
 
 ### MohamedAbdallah-14/unslop
 
@@ -551,7 +551,7 @@
 
 **怎么用它搞钱**：简历 / 求职信"去 AI 味精修"按份收费；英文商务写作代运营的改稿环节。
 
-**来源**：[MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) · ⭐195 · MIT · 更新于 2026-11-20（star 与更新时间均经 API 核验）
+**来源**：[MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) · ⭐203 · MIT · 更新于 2026-12-02（star 与更新时间均经 API 核验）
 
 ### asavvin-pixel/unslop
 
@@ -564,7 +564,7 @@
 
 **怎么用它搞钱**：英文深度稿"结构级去味"服务；按 voice 校准的个人写作 skill 定制。
 
-**来源**：[asavvin-pixel/unslop](https://github.com/asavvin-pixel/unslop) · ⭐89 · MIT · 更新于 2026-11-18（star 与更新时间均经 API 核验）
+**来源**：[asavvin-pixel/unslop](https://github.com/asavvin-pixel/unslop) · ⭐94 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验）
 
 ### woerndl/unsloppify
 
@@ -577,7 +577,7 @@
 
 **怎么用它搞钱**：Agent 工作流"去味默认配置"搭建服务；代运营管线的常驻去味层。
 
-**来源**：[woerndl/unsloppify](https://github.com/woerndl/unsloppify) · ⭐31 · 暂无 LICENSE（API 未识别） · 更新于 2026-11-17（star 与更新时间均经 API 核验）
+**来源**：[woerndl/unsloppify](https://github.com/woerndl/unsloppify) · ⭐32 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### badmuriss/unslop
 
@@ -617,7 +617,7 @@
 
 **怎么用它搞钱**：公文 / 文档代写——"统计标准 + 清单验收"当交付证据，按篇或按套收费；给企事业单位搭"风格量化 + 自检"写作 skill，收搭建费。
 
-**来源**：[larashero3-dotcom/lieflat-gongwen](https://github.com/larashero3-dotcom/lieflat-gongwen) · ⭐2656 · 暂无 LICENSE（API 未识别） · 更新于 2026-11-21（star 与更新时间均经 API 核验） · X 介绍：[@Rk1ngggg（2026-11-08）](https://x.com/Rk1ngggg/status/2119303603945123880) · 同作者后续 4 条回复仅浏览器侧读取
+**来源**：[larashero3-dotcom/lieflat-gongwen](https://github.com/larashero3-dotcom/lieflat-gongwen) · ⭐2811 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 介绍：[@Rk1ngggg（2026-11-08）](https://x.com/Rk1ngggg/status/2119303603945123880) · 同作者后续 4 条回复仅浏览器侧读取
 
 ### @alex_dezhou 先对齐再改的三段工作流（不要一上来就让模型直接改）
 
@@ -865,7 +865,7 @@
 
 **怎么用它搞钱**：把"粘贴版提示词＋扫描器"做成跨模型去味服务，按号收费；扫描报告当改稿交付证据。
 
-**来源**：[haidrrrry/humanize-ai-writing](https://github.com/haidrrrry/humanize-ai-writing) · ⭐27 · MIT · 更新于 2026-11-17
+**来源**：[haidrrrry/humanize-ai-writing](https://github.com/haidrrrry/humanize-ai-writing) · ⭐30 · MIT · 更新于 2026-11-30
 
 ### marian-kamenistak/linkedin-post-writing-skill
 
@@ -891,7 +891,7 @@
 
 **怎么用它搞钱**：学术写作润色服务——"严肃度＋角色确认后再改"当流程，按篇收费；"去 AI 味但保留学术严谨"可作学生向代写卖点。
 
-**来源**：[Smith-2758/Humanizer-zh-academic](https://github.com/Smith-2758/Humanizer-zh-academic) · ⭐30 · MIT · 更新于 2026-11-04
+**来源**：[Smith-2758/Humanizer-zh-academic](https://github.com/Smith-2758/Humanizer-zh-academic) · ⭐33 · MIT · 更新于 2026-12-03
 
 ### xcLee001/SonicVale
 
@@ -904,7 +904,7 @@
 
 **怎么用它搞钱**：接短剧配音单——"每角色绑同一音色＋批量生成"当流程，按集收费；多角色配音可打包进短剧代制服务。
 
-**来源**：[xcLee001/SonicVale](https://github.com/xcLee001/SonicVale) · ⭐653 · AGPL-3.0 · 更新于 2026-11-20 · X 介绍：[@TuyetloanP81840（2026-11-19）](https://x.com/TuyetloanP81840/status/2123328212700893554)
+**来源**：[xcLee001/SonicVale](https://github.com/xcLee001/SonicVale) · ⭐662 · AGPL-3.0 · 更新于 2026-12-01 · X 介绍：[@TuyetloanP81840（2026-11-19）](https://x.com/TuyetloanP81840/status/2123328212700893554)
 
 ### @KysonBuilds 去"抛光套话"：先让 AI 面试你，再建一份四层上下文文件
 
@@ -996,8 +996,137 @@
 
 **来源**：[@leppppp1（2026-11-21，X Article 全文已读）](https://x.com/leppppp1/status/2124056684847153377) · Article：[把 100 种顶级配色做成了一个 AI 封面 Skill：零错字、1 秒一键换肤、MIT 免费商用](https://x.com/i/article/2124049375118913537) · 项目 [Jacobzhazha/cover-palette-studio](https://github.com/Jacobzhazha/cover-palette-studio) · MIT · 0★（当日新建库，star 与更新时间均经 API 核验）
 
+### @superfang119 Three.js×MiniMax-H3 总纲：56 组实验、379 条真机视频摸清物理边界（2026-11-30）
+
+**核心提炼**
+- 解决什么问题：用 3D 代理控 AI 视频机位，画面总蒙一层"石膏灰"、白模味洗不掉；纯文字控镜更是抽卡。作者在本地 96GB 工作站搭两座自动化靶场，Three.js 生成精确到帧的 3D 代理动画，往 MiniMax H3 灌 56 组边界实验、379 条真机有声视频（第一轮 48 项摸底 185 条 + 第二轮 D01–D08 控制变量深挖 194 条，0 条报错），把底层规律量化出来。
+- 核心用法（4 个刷新认知的实测数字）：1) 别再喂纯白模：Three.js 传统白模换成高反差线框图喂 Fun ControlNet，结构边缘对齐度从 0.1709 飙到 0.5088（3 倍），"白模水泥灰污染"暴跌 86%（材质串色相关性 0.0527→0.0073）；2) 引导步数越满反而越糊：20 步采样只留前 2 步扶几何骨架（keep_steps=2，end_at=0.15）就松手，白模残余从满步的 9.91% 压到 1.47%，建筑锐度 4.05→7.89（近一倍）；3) 文字和 3D 打架有精确拐点：提示词写"往左"、3D 硬推"往右"，S 型夺权临界点在 strength=0.456（R²=0.9089），低于 0.35 全听文字，跨过 0.55 几何以 99.6% 统治力接管；4) H3 原生懂 3D 空间声学：无外部配音，3D 简模摩托从左划到右，直出 48kHz 音轨自带 19.43～37.81dB 左右耳立体声跟随，夜幕警车贴脸掠过甚至算出 647Hz 真实多普勒频移。
+- 核心用法（机位与代理几何，Article 第一节已核验）：希区柯克变焦（焦段 15↔100 对拉）前景主体高度全程钉在 151.0 像素、变异系数 0.0，边缘 F1 0.863；五通道同 Seed 横评：纯白漫反射 Edge F1 0.1709，深度图/法线图 0.165～0.239，线框 0.5088；目标占画面宽 20% 以上跟踪召回 100%，缩到 5% 跌到 29.03%（2% 归零），远景控人切中景；1 像素宽不断裂的电线/剑芒存活率 89.63%；源视频必须锁 24.0fps，喂 12fps 音高暴涨 +100%，60fps 暴跌 -60%。
+- 核心用法（5 人穿插不换脸，Article 第二节已核验）：3/4/5 个色块编码角色 S 型穿插互挡，身份重识别率全部 100%（相似度 0.9535～0.9935），零换脸零粘连；完全遮挡别超 1 秒（24 帧内色相漂移 0.65°～3.62°，满 2 秒放大 17 倍到 11.63°）；出画再入画别超 1.5 秒（36 帧内相似度 0.9371，3.0 秒掉到 0.7663）。
+- 什么时候用 / 常见坑：用 Three.js/Blender 代理控 MiniMax H3 机位、运镜、群像调度时直接抄参数；坑：10 条能直接抄进 ComfyUI 的黄金参数在 Article 全文，本文只核验了前两节；数字均为作者单人实测，未经第三方复核。
+
+**适用场景**：AI 短片/短剧创作者；用 3D 代理控镜、做复杂运镜与群像调度的团队。
+
+**怎么用它搞钱**：接"3D 控镜 + AI 成片"代做——按"代理搭建 + 参数表 + 成片"打包收费；或把这套边界参数沉淀为自己的接单 SOP。
+
+**来源**：[@superfang119（2026-11-30，X Article 全文已读，fxtwitter API 核验）](https://x.com/superfang119/status/2127373676060561517) · Article：[连跑 56 组实验、379 条有声视频，测穿 Three.js 控 H3 物理边界](https://x.com/i/article/2127373457763823617) · 注：与 12-02 连载第 1 篇总览同属 379 组数据集、角度不同，不重复计实验量
+
+### @superfang119 Three.js×MiniMax-H3 连载第 1 篇：379 组实测挖出 5 条反直觉真相（2026-12-02）
+
+**核心提炼**
+- 解决什么问题：提示词控镜抽 20 次崩 19 次——旋转、长遮挡、多道具一上，纯文字控场等于闭眼开盲盒。作者本地 RTX PRO 6000 花 9 小时跑完 379 组 Three.js×MiniMax-H3 实测（第一轮 8 大维度 48 项摸底 185 组，第二轮 8 个临界疑点同 Seed 控制变量 194 组，含 28 条原生 48kHz WAV 声学轨；WAV/MP4 文件哈希排查，零串片零缓存复用），把镜头误差压到零。
+- 核心用法（5 条反直觉真相）：1) 三维世界重力大过屏幕下方：Z 轴 360° 桶滚翻到 180° 倒立，垂坠物贴合三维真实地面重力（90°/180° 夹角误差 43.18°/44.65°，远低于贴向屏幕底边的 87.34°/93.61°）；2) 不建海浪网格，只靠船体摇晃就能"晃"出惊涛骇浪：船体在平整光滑纯平面上剧烈颠簸俯仰 + 暴风雨海面提示词，船头白沫/浪花像素比从对照组 0.11% 激增到 10.68%（97.1 倍）；3) 只喂 Depth 深度图给建筑和人像，硬边轮廓几乎归零：Edge F1 跌到 0.0177（街景建筑）与 0.0296（写实人像），换法线贴图叠加 35° 黑色轮廓线框（NormWire）才稳住；4) ControlNet 不需要从第 1 步按死到最后 1 步：建筑场景起手强度 1.00，采样走完 15%（end_percent=0.15）就松手，画面质感自然度全场第一 0.9647、白模平面泄露降至零，结构贴合度反超全程控死的中强度组合；5) 同一段无声球体落地动画，只换参考图榨出 27.4 倍立体声频谱跨度：同一 Three.js 球体第 40 帧砸地（无音频输入），4 张材质首帧 + 描述喂 Ref2VA，48kHz 双声道频谱质心从厚雪地落篮球 152.2Hz、木板配玻璃球 1071.9Hz、水坑铁球 1746.4Hz 拉到金属甲板弹壳 4174.9Hz，>4kHz 高频金属泛音占比 30.48%。
+- 核心用法（4 条硬前提）：像素面积卡死 0.98 兆像素且为 32 的整倍数（横屏 1344×768、竖屏 768×1344），帧率锚定 24fps，单段帧数对齐 17k+5 网格（73 帧约 3 秒、124 帧约 5 秒、243 帧约 10 秒），Three.js 渲染帧数与 H3 采样帧数一一对应；蒸馏 LoRA 权重锁死 1.0，加速补丁必选 BF16（Kijai 开源 BF16 SolAttnPatch，关 int8_qk 与 int8_pv，提速 1.33–1.44 倍，千万别开 ComfyUI 内置 INT8 补丁），时间偏移保持官方 Shift(12.0, 3.0)；无负向提示词槽位，严禁"no music / no text"（H3 工作在 CFG=1.0 无负向槽位模式，写"no background music"反而唤醒音乐注意力导致背景嗡嗡响），所有限制改写成纯正向物理收音与干净场景描述；硬件吞吐参考：96GB 显存单卡跑 124 帧 768p 单镜，pika6+SolAttn 31.7 秒、turbo8+SolAttn 36.3 秒、native20 约 69.1 秒，24GB 消费级显卡配低显存 offload 也能跑。
+- 什么时候用 / 常见坑：本地搭 Three.js×H3 工作流、做复杂运镜前先对齐 4 条硬前提；坑：与 11-30 总纲帖同属 379 组数据集、角度不同（本篇为连载第 1 篇总览），不重复计实验量；8 篇连载地图见 Article 末尾（第 2 篇调参破局、第 6 篇长镜头饱和度漂移等）。
+
+**适用场景**：本地跑 MiniMax H3 的 AI 视频创作者；想用代码代理替代提示词抽卡的团队。
+
+**怎么用它搞钱**：接"Three.js 代理 + H3 成片"代做——复杂运镜、群像调度按镜收费；或把 379 组参数表做成自己的出片 SOP 接单。
+
+**来源**：[@superfang119（2026-12-02，X Article 全文已读，fxtwitter API 核验）](https://x.com/superfang119/status/2128047651165974763) · Article：[用 Prompt 赌 AI 运镜，抽 20 次崩 19 次](https://x.com/i/article/2127692550731599872)
+
+### @superfang119 50 秒 AI 长镜头防烧：MotionContext + Ref2VA 潜空间三件套（2026-12-03）
+
+**核心提炼**
+- 解决什么问题：拼 30～50 秒 AI 长镜头，传统"抽末帧硬接"到第 5～6 段（30 秒）画面就烧坏——干净大理石走廊反复编解码后墙面烧成刺眼橙黄焦糊色，饱和度暴涨漂移，西装糊成死黑、人物换脸。
+- 核心用法：MotionContext + Ref2VA 首段锁锚：每段吃前导潜空间续接（裁掉开头 22 帧防"吃秒"），同时全程钉死第 1 段身份参考图；实测 10 段 50 秒一镜到底"完全没烧没糊"：墙面干净、亮度与饱和度被钉死、人物 10 段不换脸、长遮挡后人物依然认得路；量化：总饱和度漂移从 0.140 压到 0.0374（-73%），人物保持率从反例的 0.24～0.46 提升到 0.83；反例对照：传统抽末帧硬接，第 5～6 段饱和度漂移 0.140、人物相似度跌穿到 0.24～0.46。
+- 什么时候用 / 常见坑：30 秒以上一镜到底、长镜头接力时用；坑：完整节点参数与 10 条黄金阈值在 11-30 总纲帖（同作者）里，本帖为连载第 6 篇的可视化对照；数字为作者自报实测，未经第三方复核。
+
+**适用场景**：AI 短剧/短片长镜头、MV 一镜到底、广告长镜头创作者。
+
+**怎么用它搞钱**：接长镜头 AI 短片代做——"50 秒一镜到底不烧不糊"当卖点，按镜/按秒收费。
+
+**来源**：[@superfang119（2026-12-03，fxtwitter API 核验）](https://x.com/superfang119/status/2128466787729653986) · 总纲见同作者 11-30 帖
+
+### @BRContentNews 让 AI 视频不像 AI 的 5 个方法：参考图 + Grayboxing + 摄影师式提示词 + 真实表演 + 颗粒收尾（2026-12-04）
+
+**核心提炼**
+- 解决什么问题：AI 视频一眼假——蜡质皮肤、舞台感构图、扁平表演。Curious Refuge 的 Caleb Ward 在 Artlist Academy 的 19 分钟教程里给出去味五法（Bottle Rocket Content 2026-12-03 转述整理，全文已读）。
+- 核心用法（5 法）：1) 从参考图出发：纯文本提示易出过度完美/舞台感画面，用真实素材静帧做起始帧，参考图提供色彩分级、镜头特性与颗粒，角色与构图另行处理，减少蜡质、过对比皮肤；Artlist Style Kit 可保存参考图与调色板保跨生成一致；2) Grayboxing（视频参考锁定运动）：维京人环绕镜头对远处怪物为例，纯文本无法让维京人正确朝向、按预期揭示怪物；同时用三份参考——多角度角色表、起始帧截图、实拍参考视频，用 @ 标签调用，先以 2K/4K 生成静帧作视频起始帧；为省积分先低分辨率以 10 秒片段起草，之后再渲染 1080p；3) 像摄影师一样写提示词：沙漠旅人击杖、尘土环绕为例，加入 handheld camera（手持）、over-the-shoulder（过肩）、35mm 镜头、motion blur（动态模糊）、pull-back 与 reverse low-angle（反向低机位），并提示做贴近起始图的小幅变化、不要完全复制；4) 借用真实表演：文本提示的对白扁平、缺情绪，录制真实音频或真人演员表演作参考；音频做法是导出为"黑视频+内嵌声音"，模型把语音语调与表演迁移到生成角色上；5) 以颗粒与轻调色收尾：在剪辑器里做轻度调色并叠加真实拍摄的电影颗粒（可用 Artlist 素材库或其剪辑插件），颗粒以叠加层覆盖全片并调不透明度，"最后百分之几的真实感在大屏上才看得出来"。
+- 什么时候用 / 常见坑：任何 AI 视频生成器出片前套这五法；坑：教程在 Artlist 平台内完成，Style Kit 与 @ 引用为 Artlist 功能，但思路可迁移到其他生成器；五法多为传统制片实践（参考 footage、镜头语言、真实表演、颗粒），不是 AI 专属。
+
+**适用场景**：所有 AI 视频创作者；想让 AI 成片接近实拍质感的人。
+
+**怎么用它搞钱**：接"AI 视频去味精修"单——按"参考图 + 运动锁定 + 颗粒调色"打包收费；或把五法做成出片检查清单卖给短视频团队。
+
+**来源**：[@BRContentNews（2026-12-04，fxtwitter API 核验）](https://x.com/BRContentNews/status/2128608183287435374) · 文章：[How to Make AI Video Look Real: 5 Techniques From Artlist](https://www.bottlerocketcontent.com/how-to-make-ai-video-look-real-curious-refuge-artlist-five-techniques/)（Bottle Rocket Content，2026-12-03，全文已读；原教程：Curious Refuge Caleb Ward × Artlist Academy）
+
+### @superfang119 Blender×MiniMax-H3：28 套开源 Blender 技能接本地 H3，97 组实测（2026-12-04）
+
+**核心提炼**
+- 解决什么问题：WebGL 控镜头爽，但真物理碰撞、布料风场、光线追踪阴影、3D 资产体检这些硬骨头 Three.js 做不动。作者把 GitHub 开源包 EL4CTEO/blender-skills（28 套 Blender 5.x 工业脚本）接进本地 MiniMax-H3，RTX PRO 6000 + Blender 5.3.0 实跑 97 组同种子控制变量真机实测（纯 GPU 净算力 68 分钟，0 报错，成片与 48kHz 音轨全唯一无重复），先跑完技能包自带的 25 套 80 个核心测试。
+- 核心用法（验收口诀三句）：1) 看物理定通道：要照度脉冲或太阳扫影走 Beauty / Shadow-Luma，要硬拓扑重组走 NormWire、严禁碰 Depth，柔体布料切 Clay e=0.50；2) 做 360° 别盲堆 Ref2VA：先过 qa_check 到 0 错，再上 FL2VA 首尾锁正面 + AddGuide 钉三象限 + NormWire，快两倍多还零漂移；3) 实拍 VFX 必带物理遮罩：Cycles Shadow Catcher 提取半影，湿路反射先藏灯光防灯斑污染，最后留 13 秒跑一遍 RelayVSR 2x 抹平接缝。
+- 核心用法（S07 360° 商业资产工厂，96.8 分第 1）：qa_check.py 扫出并修掉 4 类 3D 瑕疵（浮空零件、7 处法线翻转、未应用缩放、缺失 UV）到 0 错，turntable.py 输出首尾重合度 SSIM=1.0000 的 360° 转盘代理；最优管线不是 4 视角满血 Ref2VA（native20，165.4 秒，背面相似度 0.7765，闭合 0.9591），而是轻量 FL2VA 把第 1 帧和第 73 帧双双锁死同一张正面英雄图 + AddGuide 在潜空间把 f18/f36/f54 三张 H3-Image 母图当钉子硬钉进去 + NormWire 360° 代理：仅 70.5 秒（turbo8，提速 2.35×；pika6 仅 54.4 秒），0°→360° 首尾闭合相似度 0.9801（35.03dB），纯背面还原度 0.9557。
+- 核心用法（S08 Cycles 真光追 VFX + 2.5K 超分，93.7 分第 2，彻底去掉"贴纸味"）：紧致轮廓遮罩（Tight Mask）锁死地面像素、画不出脚底影子，机甲像贴上去的不干胶；改用 Cycles OPTIX 真实光线追踪 Shadow Catcher（单帧 0.52 秒）；雨夜湿路面提取镜面倒影遮罩时必须把场景照明面光临时关掉、只留金属球自身微弱自发光，否则灯光矩形反光斑会污染 49ch 遮罩；以仅占全屏 6.60% 的极窄遮罩面积锁死剩下 93.4% 的真实雨夜高架桥，换来 100% 真阴影加湿地拉长倒影召回；接 Cycles 物理遮罩加 49ch Inpaint（native20），背景锁死 18.84–21.22dB / SSIM 0.7172，脚底焊出真实压暗接触软影和金色湿路垂直倒影（ΔLuma=-10.47/-17.99），而 Tight Mask 会出现 ΔLuma=+13.83~+13.92 的反向发亮悬浮感；最后 12–14 秒套一层本地 RelayVSR 2x 拉到真 2.5K（2688×1536），锐度暴涨 7.44×（机甲）与 4.27×（金属球）。
+- 核心用法（S05 几何节点 × 词向量，90.6 分第 3）：高频硬表面棱柱/拓扑剧变千万别喂 Depth 深度图——399 根六角玄武岩柱 Edge F1 从 NormWire 的 0.5915 暴跌 80.3% 至 0.1165，棱角被粘连糊成同心大台阶；换回 NormWire 后 288 块晶格炸成旋涡再重组圣殿仍有 Edge F1=0.8063、拓扑同步率 r=0.8729；提示词尾（词向量前留一个空格）挂本地官方 Style Embeddings（embedding:minimaxh3_blooming_flowers / embedding:minimaxh3_four_seasons），色相熵从 2.24 bits 飙到 4.02 bits、鲜艳度 51.3%，four_seasons 可在 3 秒内演完夏绿、秋枫到冬雪，光流跟随度 0.8211。
+- 核心用法（S06/S01 光学事件必须给带光影的通道）：24 小时物理天光重打光，Beauty 彩光通道 + turbo8（e=0.35）太阳阴影跟踪误差压进 10.87°（相关系数 0.9806），方尖碑外立面 SSIM 0.7124；赶时间可用 6 步 pika6 + Shadow-Luminance 纯灰度光影通道（e=0.35）做到 12.37°；3D 闪电暴雨中 Beauty e=0.35 让雨夜水洼街景爆出 ΔL=+118.85（照度同步 r=0.7993），NormWire 照度同步仅 0.129；声学上首闪炸雷卡点误差仅 28.3ms（不到 1 帧），低频雷鸣把频谱质心压到 1943Hz，无闪对照只出 5336–5525Hz 的细密雨声。
+- 核心用法（S02 刚体与布料要求相反）：40 块石砖高塔第 18 帧被铁球砸塌，Clay e=0.50（turbo8）撞击动量爆发 7.16×（光流 r=0.8579），NormWire native20 首撞碎砖音频起音误差 11.7ms；但 3.45 米狂风猩红丝绸长旗，NormWire 在低截断下会把旗尾撕出分叉伪影（光流相关 -0.199），唯一保持完整连续 S 型大波浪的是 Clay e=0.50（turbo8）；48kHz 原生声学中刚体碎砖自动落在 2169–4000Hz 清脆高频，狂风丝绸沉到 1210–1422Hz 呼啸中低频。
+- 核心用法（S04 三渲二反向强灌 35mm 电影）：粗黑描边三渲二代理 + 提示词硬写"35mm 极致写实电影实拍"，截断比 e=0.15 时 2D 黑墨彻底剥干（残留仅 6.06%）变纯实拍武打片；e=0.35 卡在写实微纹理峰值（34.86%）与挥斩动态峰值（0.7392）的双峰交叉点，出现类似《蜘蛛侠：平行宇宙》的跨次元张力；e=0.70 开始发僵、红披风糊光。
+- 核心用法（S03 ARKit 52 形态键微表情，74.4 分）：52 个 ARKit 形态键 + groom.py 的 3940 根 3D 飘动发丝，编排"微笑→第 38 帧惊愕挑眉张口→第 62 帧抿嘴哽咽"，12 支真人特写肤质自然度全部稳在 80.0–81.6/100，"彻底告别塑料痘坑"，口腔张开曲线与 ARKit 真值相关性 0.6973（f38 惊愕幅比 3.40×）；翻车坦白：turbo8 样本里一缕偏散的 3D 发丝掠过嘴角，H3 把偏硬黑发丝直接贴在女演员左颊上；切 20 步满血 native20 后才被自然融顺消除，代价是口型夸张度略收（r=0.6186）；商业广告级洁净面孔要么把 3D 代理里的凌乱碎发剪净只喂纯 ARKit NormWire，要么直接切 native20 兜底。
+- 核心用法（4 条源码排雷）：刚体脚本必须同时传非空 active 与非空 passive，否则空列表会被当作"未指定目标"把全场景可见网格都设成 PASSIVE SPHERE，第 2 帧石塔大爆炸、碎片飞出 208 米；三渲二 toon_setup.py 的 build_group() 每次运行会把全局 NPR_Toon 节点组清空重建，只能一次把全场景物体打包送进去；Blender 5.3.0 砍掉了 BLENDER_EEVEE_NEXT、use_gtao、ShaderNodeTexSky 的 NISHITA 枚举、旧版合成器 scene.node_tree 与 action.fcurves，双 GPU 跑 Cycles 易把 AMD 核显混进渲染队列。
+- 什么时候用 / 常见坑：360° 商业资产转盘、实拍街景 VFX 植入、刚体破碎/真布料风场、Geometry Nodes 程序化生长、24 小时物理天光重打光、ARKit 微表情这五类硬骨头才搬 Blender，批量分镜预演与复杂运镜仍用 Three.js；坑：作者称此前 Three.js 压测为 497 组，与 11-30/12-02 两帖所称 379 组口径不一致，未核实；EL4CTEO/blender-skills 本体见本批 GitHub 新增；数字均为作者单人实测，未经第三方复核。
+
+**适用场景**：AI 短片/广告/VFX 创作者；用 Blender 控 H3 做实拍级植入与资产转盘的团队。
+
+**怎么用它搞钱**：接"Blender 控镜 + H3 成片"代做——360° 资产转盘、实拍 VFX 植入按件收费；或把 8 大火花配方沉淀为自己的接单 SOP。
+
+**来源**：[@superfang119（2026-12-04，X Article 全文已读，fxtwitter API 核验）](https://x.com/superfang119/status/2128655531422498941) · Article：[把 28 套开源 Blender 5.3 技能接进本地 MiniMax-H3 实跑 97 组](https://x.com/i/article/2128655181558820864) · 技能包：[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)（见本批 GitHub 新增）
+
+### jalaalrd/anti-ai-slop-writing
+
+**核心提炼**
+- 解决什么问题：AI 写的英文一眼被识破——delve、tapestry、"Not just X but Y"、破折号滥用这类统计特征，读者和检测器都能抓。这个 skill 把可检测的 AI 写作模式做成硬约束，让任何模型输出都先过一遍去味规则。
+- 核心用法：50+ 禁词、35+ 禁用短语、16 个禁用句首、10 种结构模式（rule of three、均匀句长、对冲跷跷板、被动语态等）、标点马脚（破折号滥用、感叹号堆叠）、格式泄漏（正文里混 markdown、emoji 列表、标签堆叠），另加准确性检查（编造统计、假引用、假轶事）；依据：卡内基梅隆 2025 研究、Wikipedia《Signs of AI Writing》、Buffer 5200 万帖分析；安装：Claude Code 插件市场 `/plugin marketplace add jalaalrd/founder-toolkit`，或把 SKILL.md 拷进 Cursor/Codex/Gemini CLI 的 skills 目录，也可直接粘进任何 AI 对话当系统约束。
+- 什么时候用 / 常见坑：写英文推文、邮件、文章、简介、报告时常驻；坑：暂无 LICENSE（API 未识别），商用前自行核对许可；约束是英文写作模式为主，中文稿需另配中文去味规则。
+
+**适用场景**：英文内容出海、跨境电商 listing、英文博客的内容团队。
+
+**怎么用它搞钱**：英文润色/代写服务——把这套 skill 接进代写管线，"检测特征全过"当交付标准，按篇收费。
+
+**来源**：[jalaalrd/anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · ⭐640 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-02（GitHub API 核验；README 已读）
+
+### misbahsy/anti-ai-slop
+
+**核心提炼**
+- 解决什么问题：改完一遍不知道改干净没有——这个 skill 不只改，还设四道关卡逐项验收，不合格打回重改，最多两轮。
+- 核心用法（四道关）：1) 不可见字符检查；2) linter 扫描；3) 第二个 Agent 复审；4) 可选另一模型复审；改写清单 27 条：否定平行句（"不是价格问题，是信任问题"）、清嗓子开场（"Here's the thing"）、假深刻收尾、"As you can see"式替读者总结、120+ AI 词汇、100+ 空话短语、机器人残留（"Great question""Hope this helps"）、无来源断言、堆叠对冲词等；节奏与格式也管：每句一个对比、 rhetorical question 自问自答过多都会被标。
+- 什么时候用 / 常见坑：Claude Code / Codex 用户；坑：四道关里"第二 Agent 复审"要多花 token，长文成本注意；英文模式为主。
+
+**适用场景**：英文长文、报告、邮件批量去味；对交付质量要"复审留痕"的内容团队。
+
+**怎么用它搞钱**：把"改写 + 四关验收报告"打包成英文润色服务，验收报告就是信任状，按篇收费。
+
+**来源**：[misbahsy/anti-ai-slop](https://github.com/misbahsy/anti-ai-slop) · ⭐110 · MIT · 更新于 2026-11-27（GitHub API 核验；README 已读）
+
+### distil-labs/distil-ai-slop-detector
+
+**核心提炼**
+- 解决什么问题：想知道一段文字是不是 AI 写的，但不想把稿子上传到任何检测网站。这个项目把一个 270M 的微调模型（Gemma 3）做成浏览器插件，全程本地跑，文字不出本机。
+- 核心用法：Chrome 扩展加载即用，模型约 253MB 首次下载后缓存，CPU 就能跑；作者自报测试集准确率约 100%（与 120B 教师模型相当）、量化版约 95%——均为作者自报测试集数据，未经第三方验证；另有 HuggingFace 模型可直接调用。
+- 什么时候用 / 常见坑：收稿、审稿、验代写交付时快速筛查；坑：准确率是作者自报，短文本、改写后文本的识别率未经验证，别当唯一证据；检测只是辅助，改写还得靠去味 skill。
+
+**适用场景**：内容团队审稿、代运营验收、收外部供稿的编辑。
+
+**怎么用它搞钱**：把"本地检测 + 人工复核"做成审稿服务的一环，或给代写客户出"AI 率检测报告"按次收费。
+
+**来源**：[distil-labs/distil-ai-slop-detector](https://github.com/distil-labs/distil-ai-slop-detector) · ⭐97 · Apache-2.0 · 更新于 2026-12-01（GitHub API 核验；README 已读）
+
+### EL4CTEO/blender-skills
+
+**核心提炼**
+- 解决什么问题：想让 AI 视频的运镜、碰撞、布料、光影按真实物理走，纯提示词只能抽卡——这个开源包把 28 套经过实测的 Blender 5.x 工业脚本做成 Agent Skill（建模、UV、PBR、烘焙、绑定、动画、布料、毛发、环境、三渲二、优化、导出、渲染、视频、天气、仿真、QA 全齐），让 Claude Code/Codex 等 Agent 直接调用 Blender 干活。
+- 核心用法：安装：Claude Code `/plugin marketplace add EL4CTEO/blender-skills` + `/plugin install blender-agent-skills@blender-agent-skills`，或 `npx @el4cteo/blender-skills`；需要 Blender 5.2 LTS 或更新（5.3 已验证），Blender MCP 服务器可选（有则 Agent 直接操作打开的 Blender，没有则后台跑 Blender）；每套 skill 都在真实 Blender 里实测过，带 CI；经 @superfang119 2026-12-04 帖引入：作者用它接本地 MiniMax-H3 实跑 97 组（360° 资产工厂、Cycles 真光追 VFX、几何节点繁花等 8 大火花，详见本批 @superfang119 条目）。
+- 什么时候用 / 常见坑：Blender 控镜、刚体/布料仿真、Cycles 光追阴影、资产 QA 时用；坑：Blender 5.3.0 有破坏性改动（BLENDER_EEVEE_NEXT、use_gtao、NISHITA 枚举、旧版合成器 scene.node_tree、action.fcurves 被砍），刚体脚本须同时传非空 active 与 passive，详见 @superfang119 条目排雷。
+
+**适用场景**：用 Blender + AI 视频模型做实拍级成片的创作者与小团队。
+
+**怎么用它搞钱**：接"Blender 控镜 + AI 成片"代做——360° 资产转盘、实拍 VFX 植入按件收费；或帮团队搭 Blender×H3 工作站。
+
+**来源**：[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) · ⭐4669 · MIT · 更新于 2026-12-04（GitHub API 核验；README 已读；经 @superfang119 2026-12-04 帖引入）
+
 ## 更新日志
 
+- 2026-12-04（早档）：新增 9 条——X 5 条（@superfang119 Three.js×H3 总纲 56 组/379 条：线框 3 倍 + 15% 松手 + 0.456 夺权拐点 + 19.4dB 空间声学，11-30 20:06；@superfang119 连载第 1 篇 379 组 5 条反直觉真相 + 4 条硬前提，12-02 16:44；@superfang119 50 秒长镜头 MotionContext + Ref2VA 防烧：饱和度漂移 0.140→0.0374、人物保持率 0.83，12-03 20:30；@BRContentNews 转述 Curious Refuge Caleb Ward 五法：参考图 + Grayboxing + 摄影师式提示词 + 真实表演 + 颗粒收尾，12-04 05:51；@superfang119 Blender×H3 97 组：FL2VA 360° + Cycles 真光追去贴纸味 + 8 大火花 + 4 条排雷，12-04 09:00；5 帖正文与时间戳均经 fxtwitter API 逐条直读核验——3 篇 Article 全文已读；去重：4 条 superfang119 帖与库内 10-13 真人感五法条目不同帖不重复，3 篇 Article 与 12-01 拉片库 H3 条目不同主题；11-30 总纲与 12-02 第 1 篇同属 379 组数据集、角度不同，不重复计实验量；Blender 帖所称此前 Three.js 压测 497 组与 379 组口径不一致，已注明未核实；数字均为作者单人实测，未经第三方复核）；GitHub 4 个（jalaalrd/anti-ai-slop-writing 640★ 暂无 LICENSE：50+ 禁词 + 35+ 禁语 + 16 句首 + 10 结构模式，CMU 2025 + Wikipedia 特征 + Buffer 5200 万帖分析背书；misbahsy/anti-ai-slop 110★ MIT：改写 + 四道关卡验收（不可见字符/linter/第二 Agent/可选他模型复审），27 条 tells；distil-labs/distil-ai-slop-detector 97★ Apache-2.0：270M 微调模型浏览器本地检测，作者自报测试集准确率约 100%/量化版约 95% 未经第三方验证；EL4CTEO/blender-skills 4669★ MIT：28 套 Blender 5.x 工业脚本 Agent Skill，经 @superfang119 12-04 帖引入）；另刷新 25 个老条目 star（humanizer 71674→76723、Humanizer-zh 23433→24315、sepia 3913→4020、lieflat-less-ai-tone 8466→9575、lieflat-gongwen 2656→2811、shuorenhua 2725→2910、human-writing 4684→4848、AIWriteX 2301→2368、StealthHumanizer 228→246、humanize-text 3522→3469 微降、chinese-ai-humanizer 90→91、best-humanizer-handbook 364→360 微降、slopornot 59→62、woerndl/unsloppify 31→32、haidrrrry/humanize-ai-writing 27→30、Humanizer-zh-academic 30→33、SonicVale 653→662、OUBIGFA 989→1026、theclaymethod/unslop 1191→1294、mshumer/unslop 571→575、MohamedAbdallah-14/unslop 195→203、asavvin-pixel/unslop 89→94、humanize-text-skill 245→241 微降、quiron 67→69、FeedHive 112→115；badmuriss/unslop 23、wx5352/AI-Human 161、marian-kamenistak/linkedin-post-writing-skill 53 不变）；未收：设计/UI 类去味按 10-26/11-08/11-21 先例不收（Nutlope/hallmark 66,221★、heydamir/unslop 25,785★、erkamyaman/unslop-anything 2651★、felipebasurto/unslop-ui 1087★、AThevon/genjutsu 934★、Laith0003/ux-skill 116★、Logiaweb/limora-unslop 109★ 等）；代码 slop 检测（flamehaven01/AI-SLOP-Detector 127★、rsionnach/sloppylint 93★）非写作/视频去味不收；暂缓：SpeedAI-team/HumanizerAI 133★（商业 API 服务文档）、sanjaysah101/humanize-ai 65★（黑客松演示）、chengez/Adversarial-Paraphrasing 55★（论文实现）；14 组关键词×Latest＋5 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词组只翻首屏、Sora/Veo/Kling 各自单独加"去AI味/真实感"的组合未单独跑、"AI视频 电影感/handheld AI video"等英文变体未跑、@北衡 Gemini 4 帖未点开全文核查、视频类帖子口播未转录、覆盖至约 09:03（浏览器任务结束时间）
 - 2026-11-21（晚档）：新增 3 条——X 3 条（@ChatGptAstra 数字人美女去 AI 味三步法：Pinterest 找 5–10 张真人图语言化面部特征（统一性＋差异化）→ Grok Imagine 并行出几十张挑参考图 → 多角度≥5 种×多表情≥4 种×多场景生成保一致，19:47；@Aby_krm 记者型＋制片型 AI 拉群写稿：每周扫二十来个同行挑数据暴涨异常视频 ＋ 喂爆款开头与自己稿子摸透口吻 ＋ 拉群自己聊撞选题、同行意见喂进去按高手标准把初稿骂一遍，浏览器版"侧写型 AI""把初稿写一遍"均与 API 原文不符已纠正，作者 59 粉丝新号、效果未独立核实，19:41；@leppppp1 cover-palette-studio Article 全文已读：100 套配色（46 浅/54 深、WCAG 预计算）＋ 8 套版式明暗锁 ＋ 引擎 A（AI 只画无字主体、代码渲染 HEX 排版、1 秒出 4 套）＋ 引擎 B 去土味护栏（禁黑描边/硬黑投影/蓝紫发光大脑/磨砂玻璃弹窗、强制单一视觉隐喻）＋ 可直接抄的防翻车提示词模板原文，Jacobzhazha/cover-palette-studio MIT 0★ 当日新建库，浏览器版"# Role # Palette-First…"结构在 Article 全文未见已按原文纠正，16:25）；未收：@vintcessun unslop-ui（felipebasurto/unslop-ui 679★ MIT 当日 API 核验）属界面设计去味，按 10-26/11-08/11-21 早档先例不收；@TiagerBao 仅一条原则无步骤、@Aabbhhz Anthropic 快闪店观察感想无方法、@dashiAIxz 剪辑教程标题筛掉、"真人感"首屏多为晒图与模型对比均无去 AI 味步骤；4 帖正文与时间戳均经 fxtwitter API 逐条直读核验（16:25／19:41／19:47／20:06 北京；leppppp1 Article 全文已读）；14 组关键词×Latest＋作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:08，之后新帖不在本次范围
 
 - 2026-11-21（午档）：新增 3 条——X 3 条（@KysonBuilds 去"抛光套话" Article 全文已读：5 步"面试式提示词"（最多 5 问、一次一问、答完再开始）+ 四层上下文文件（Hard Facts / Your Own Words / AI's Guesses 隔离未验证 / Open Gaps 留白），AI 是执行层不是判断层，13:01；@CraftsmanTiktok Mosseri 差值循环去 AI 味：草稿→实发逐封对比学差值 + 每周汇总改动固化成规则 + 事后对答案打分，播客拆解转述（11 月 17 日播客）未独立核验 Mosseri 原话，浏览器版"3 步落点"（每天 3–4 封邮件练习/100 字风格画像）在 API 原文未见，已按原文四步纠正，13:32；@lovethelife2333 对话式写作 Article 全文已读：先聊天想清楚再让 AI 整理成文（引自「小晚不在」教程），人做上下文管理/方向控制/结果评价 = 人工参与的 Harness，搜商案例，作者自述仅为个人解释不证明更优，14:57）；另刷新 2 个老条目 star（Nanako0129/sepia 3912→3913、larashero3-dotcom/lieflat-less-ai-tone 8389→8466）并纠正 lieflat LICENSE 为 CC BY-NC 4.0（LICENSE 文件直读确认，GitHub API 未识别）；去重：@iBoyteam sepia 介绍与 @Zhibin992 lieflat-less-ai-tone 介绍均为库内已收项目重介绍，不重复计；剔除：AI 唱歌讨论、纯断言、学术代写广告、AI 写真/短片成片展示等均无方法细节或类目不符；10 组关键词×Latest＋6 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 15:04，之后新帖不在本次范围
