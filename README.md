@@ -6,7 +6,7 @@
 > 
 > Each entry answers two questions: what problem it solves (and who it's for), and how to make money with it.
 > 
-> Star counts verified via GitHub API on 2026-12-04. Continuously updated.
+> Star counts verified via GitHub API on 2026-12-17. Continuously updated.
 
 ## 条目
 
@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：自媒体洗稿 / 代写 / 账号代运营——按账号收代运营费，或按篇收爆文代写费。
 
-**来源**：[iniwap/AIWriteX](https://github.com/iniwap/AIWriteX) · ⭐2368 · 更新于 2026-12-03
+**来源**：[iniwap/AIWriteX](https://github.com/iniwap/AIWriteX) · ⭐2449 · 更新于 2026-12-03
 
 ### rudra496/StealthHumanizer
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：内容团队润色服务——接海外内容团队、跨境卖家的英文 listing/博客润色单，按量收费。
 
-**来源**：[rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) · ⭐246 · 更新于 2026-12-03
+**来源**：[rudra496/StealthHumanizer](https://github.com/rudra496/StealthHumanizer) · ⭐272 · 更新于 2026-12-03
 
 ### lynote-ai/humanize-text
 
@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：把这条"结构改写"管线封装成自己的内容生产工具，对外提供 AI 内容人性化代处理服务；方法论全部公开，也可做成课程或咨询。
 
-**来源**：[lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text) · ⭐3469 · 更新于 2026-12-03
+**来源**：[lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text) · ⭐3424 · 更新于 2026-12-03
 
 ### Wechat-ggGitHub/chinese-ai-humanizer
 
@@ -60,7 +60,7 @@
 
 **怎么用它搞钱**：中文短视频口播代写 / 润色服务——把这个 skill 接进自己的 Agent 写稿管线，按条或按账号收润色费；"稿子不像 AI 写的"本身就是代运营的差异化卖点。
 
-**来源**：[Wechat-ggGitHub/chinese-ai-humanizer](https://github.com/Wechat-ggGitHub/chinese-ai-humanizer) · ⭐91 · 更新于 2026-11-24
+**来源**：[Wechat-ggGitHub/chinese-ai-humanizer](https://github.com/Wechat-ggGitHub/chinese-ai-humanizer) · ⭐92 · 更新于 2026-11-24
 
 ### ilien-dev/quiron
 
@@ -99,7 +99,7 @@
 
 **怎么用它搞钱**：接英文博客/脚本润色单——把"120 项检测报告"作为交付物，比纯改写多一层证据，单价更高。
 
-**来源**：[FeedHive/ai-slop-detector](https://github.com/FeedHive/ai-slop-detector) · ⭐115 · 更新于 2026-12-01 · [X 原帖 @SimonHoiberg](https://x.com/SimonHoiberg/status/2109612095763263987)
+**来源**：[FeedHive/ai-slop-detector](https://github.com/FeedHive/ai-slop-detector) · ⭐140 · 更新于 2026-12-01 · [X 原帖 @SimonHoiberg](https://x.com/SimonHoiberg/status/2109612095763263987)
 
 ### @Sukiea1008 个人风格去 AI 味闭环（AI 输出 → 精修 → 规则反哺）
 
@@ -152,7 +152,7 @@
 
 **怎么用它搞钱**：按号做"风格复现 + 去 AI 味"管线搭建服务；代写业务的差异化话术："稿子不像 AI 写的，还像你写的"。
 
-**来源**：[OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) · ⭐1026 · 更新于 2026-12-03
+**来源**：[OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) · ⭐1057 · 更新于 2026-12-03
 
 ### lynote-ai/humanize-text-skill
 
@@ -165,7 +165,7 @@
 
 **怎么用它搞钱**：把检测 + 改写 skill 接进内容代运营管线；"去 AI 味质检报告"作为交付物，给代写服务提价。
 
-**来源**：[lynote-ai/humanize-text-skill](https://github.com/lynote-ai/humanize-text-skill) · ⭐241 · 更新于 2026-11-30
+**来源**：[lynote-ai/humanize-text-skill](https://github.com/lynote-ai/humanize-text-skill) · ⭐243 · 更新于 2026-11-30
 
 ## 收录标准
 
@@ -228,7 +228,7 @@
 
 **怎么用它搞钱**：接改稿单——"Wikipedia 级特征改写 + 明细报告"，5.6 万 star 的背书就是信任状；搭配个人写作样本做"风格定制去味"，溢价空间大。
 
-**来源**：[blader/humanizer](https://github.com/blader/humanizer) · ⭐76723 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 推荐：[@mowangaih（2026-10-13）](https://x.com/mowangaih/status/2109831516062711913) · 原帖出处
+**来源**：[blader/humanizer](https://github.com/blader/humanizer) · ⭐81492 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 推荐：[@mowangaih（2026-10-13）](https://x.com/mowangaih/status/2109831516062711913) · 原帖出处
 
 ### Humanizer-zh（blader/humanizer 汉化版，专治中文 AI 腔）
 
@@ -241,7 +241,7 @@
 
 **怎么用它搞钱**：中文改稿服务 + 改动明细表当交付证据，按篇收费；打包进代写 / 代运营管线，改写前后对照表是天然信任状。
 
-**来源**：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) · ⭐24315 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 推荐：[@XiaohuiAI666（2026-10-13）](https://x.com/XiaohuiAI666/status/2109875154763534593) · 原帖出处
+**来源**：[op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) · ⭐25087 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 推荐：[@XiaohuiAI666（2026-10-13）](https://x.com/XiaohuiAI666/status/2109875154763534593) · 原帖出处
 
 ## 投稿
 
@@ -338,7 +338,7 @@
 
 **怎么用它搞钱**：按手册给客户做"工具选型 + 工作流搭建"咨询，按次收费；手册里的场景分流表可直接改成自己的服务套餐（SEO 版 / 社媒版 / 学术版）。
 
-**来源**：[lynote-ai/best-humanizer-handbook](https://github.com/lynote-ai/best-humanizer-handbook) · ⭐360 · MIT · 更新于 2026-12-02
+**来源**：[lynote-ai/best-humanizer-handbook](https://github.com/lynote-ai/best-humanizer-handbook) · ⭐359 · MIT · 更新于 2026-12-02
 
 ### numen-tech/slopornot（Agent 用双 skill：改写 + 本地检测）
 
@@ -351,7 +351,7 @@
 
 **怎么用它搞钱**：给内容团队搭"改写 + 本地检测"Agent 插件包，按团队收搭建费；检测报告可作改稿服务的交付证据。
 
-**来源**：[numen-tech/slopornot](https://github.com/numen-tech/slopornot) · ⭐62 · MIT · 更新于 2026-11-29
+**来源**：[numen-tech/slopornot](https://github.com/numen-tech/slopornot) · ⭐64 · MIT · 更新于 2026-11-29
 
 ### @KobinFlow 自媒体流水线里的去味环节（黑名单自查 + 中英分流 + 流水线站位）
 
@@ -407,7 +407,7 @@
 
 **怎么用它搞钱**：中文代写 / 润色服务——把"保事实、只删套话"写进交付标准，按篇或按号收费，"改完可直接发"就是卖点。
 
-**来源**：[MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) · ⭐2910 · MIT · 更新于 2026-12-03 · X 原帖：[@realzoeus（2026-10-26）](https://x.com/realzoeus/status/2114614706174579068)
+**来源**：[MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) · ⭐3103 · MIT · 更新于 2026-12-03 · X 原帖：[@realzoeus（2026-10-26）](https://x.com/realzoeus/status/2114614706174579068)
 
 ### @KimYx0207 Humanizer 终轮改稿三步（功能更新稿场景）
 
@@ -434,7 +434,7 @@
 
 **怎么用它搞钱**：把"Gemini 导入 + 规则复述核对 + review/refactor + 终检四问"做成可交付的改稿工作流，帮客户或团队搭 Gemini 改稿管线，按次或按号收费。
 
-**来源**：[@maverick156239（2026-10-26，X Article）](https://x.com/maverick156239/status/2114628410882625784) · Sepia 上游：[Nanako0129/sepia](https://github.com/Nanako0129/sepia) · ⭐4020 · MIT · 更新于 2026-12-03；Sepia skill 本身本库已收录（@shenxiankk 条目），本条新意在 Gemini 导入实操，不重复收 skill 本体
+**来源**：[@maverick156239（2026-10-26，X Article）](https://x.com/maverick156239/status/2114628410882625784) · Sepia 上游：[Nanako0129/sepia](https://github.com/Nanako0129/sepia) · ⭐4104 · MIT · 更新于 2026-12-03；Sepia skill 本身本库已收录（@shenxiankk 条目），本条新意在 Gemini 导入实操，不重复收 skill 本体
 
 ### @Lonely__MH AI 写作去 AI 味四步法（口述想法 → 大纲 → 风格成稿 → 复查定稿）
 
@@ -460,7 +460,7 @@
 
 **怎么用它搞钱**：接"AI 味检测 + 最小改动精修"服务，检测报告 + 复测报告当交付证据；按号做"去 AI 味质检"打包进代写管线。
 
-**来源**：[@lieflat_3（2026-11-05，X Article）](https://x.com/lieflat_3/status/2118355780474937831) · Skill 开源：[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · ⭐9575 · CC BY-NC 4.0（LICENSE 文件直读确认，GitHub API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
+**来源**：[@lieflat_3（2026-11-05，X Article）](https://x.com/lieflat_3/status/2118355780474937831) · Skill 开源：[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · ⭐10909 · CC BY-NC 4.0（LICENSE 文件直读确认，GitHub API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### @27huff 把"AI 味"拆成 21 张规则卡（可视化调教法）
 
@@ -512,7 +512,7 @@
 
 **怎么用它搞钱**：中文代写"活人感"溢价；按号做"AI 写稿 + 活人感精修"打包服务。
 
-**来源**：[KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) · ⭐4848 · MIT · 更新于 2026-12-03（star 与更新时间均经 API 核验）
+**来源**：[KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) · ⭐5001 · MIT · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### theclaymethod/unslop
 
@@ -525,7 +525,7 @@
 
 **怎么用它搞钱**：英文代写 / 代运营的"去味 + 保真"质检环节；按 voice 定制改写服务。
 
-**来源**：[theclaymethod/unslop](https://github.com/theclaymethod/unslop) · ⭐1294 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
+**来源**：[theclaymethod/unslop](https://github.com/theclaymethod/unslop) · ⭐1363 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-03（star 与更新时间均经 API 核验）
 
 ### mshumer/unslop
 
@@ -538,7 +538,7 @@
 
 **怎么用它搞钱**：按领域定制"去味 skill"交付；接"AI 内容同质化诊断"单。
 
-**来源**：[mshumer/unslop](https://github.com/mshumer/unslop) · ⭐575 · MIT · 更新于 2026-11-30（star 与更新时间均经 API 核验）
+**来源**：[mshumer/unslop](https://github.com/mshumer/unslop) · ⭐577 · MIT · 更新于 2026-11-30（star 与更新时间均经 API 核验）
 
 ### MohamedAbdallah-14/unslop
 
@@ -551,7 +551,7 @@
 
 **怎么用它搞钱**：简历 / 求职信"去 AI 味精修"按份收费；英文商务写作代运营的改稿环节。
 
-**来源**：[MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) · ⭐203 · MIT · 更新于 2026-12-02（star 与更新时间均经 API 核验）
+**来源**：[MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) · ⭐214 · MIT · 更新于 2026-12-02（star 与更新时间均经 API 核验）
 
 ### asavvin-pixel/unslop
 
@@ -564,7 +564,7 @@
 
 **怎么用它搞钱**：英文深度稿"结构级去味"服务；按 voice 校准的个人写作 skill 定制。
 
-**来源**：[asavvin-pixel/unslop](https://github.com/asavvin-pixel/unslop) · ⭐94 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验）
+**来源**：[asavvin-pixel/unslop](https://github.com/asavvin-pixel/unslop) · ⭐97 · MIT · 更新于 2026-12-04（star 与更新时间均经 API 核验）
 
 ### woerndl/unsloppify
 
@@ -590,7 +590,7 @@
 
 **怎么用它搞钱**：多语言代写去味服务；"AI 味审计打分报告"当交付物。
 
-**来源**：[badmuriss/unslop](https://github.com/badmuriss/unslop) · ⭐23 · CC BY-SA 4.0（README 标注，API 未识别） · 更新于 2026-11-16（star 与更新时间均经 API 核验）
+**来源**：[badmuriss/unslop](https://github.com/badmuriss/unslop) · ⭐24 · CC BY-SA 4.0（README 标注，API 未识别） · 更新于 2026-11-16（star 与更新时间均经 API 核验）
 
 ### @ZhaoZhaovfbc《GPT-6去AI味指令》17 条（先定风格，再改稿）
 
@@ -617,7 +617,7 @@
 
 **怎么用它搞钱**：公文 / 文档代写——"统计标准 + 清单验收"当交付证据，按篇或按套收费；给企事业单位搭"风格量化 + 自检"写作 skill，收搭建费。
 
-**来源**：[larashero3-dotcom/lieflat-gongwen](https://github.com/larashero3-dotcom/lieflat-gongwen) · ⭐2811 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 介绍：[@Rk1ngggg（2026-11-08）](https://x.com/Rk1ngggg/status/2119303603945123880) · 同作者后续 4 条回复仅浏览器侧读取
+**来源**：[larashero3-dotcom/lieflat-gongwen](https://github.com/larashero3-dotcom/lieflat-gongwen) · ⭐3030 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 介绍：[@Rk1ngggg（2026-11-08）](https://x.com/Rk1ngggg/status/2119303603945123880) · 同作者后续 4 条回复仅浏览器侧读取
 
 ### @alex_dezhou 先对齐再改的三段工作流（不要一上来就让模型直接改）
 
@@ -852,7 +852,7 @@
 
 **怎么用它搞钱**：把这套"改写＋检测评分"部署成自己的去味服务，按量收费；检测评分报告可作改稿服务的交付证据。
 
-**来源**：[wx5352/AI-Human](https://github.com/wx5352/AI-Human) · ⭐161 · README 标注 MIT（API 未识别） · 更新于 2026-11-07
+**来源**：[wx5352/AI-Human](https://github.com/wx5352/AI-Human) · ⭐145 · README 标注 MIT（API 未识别） · 更新于 2026-11-07
 
 ### haidrrrry/humanize-ai-writing
 
@@ -865,7 +865,7 @@
 
 **怎么用它搞钱**：把"粘贴版提示词＋扫描器"做成跨模型去味服务，按号收费；扫描报告当改稿交付证据。
 
-**来源**：[haidrrrry/humanize-ai-writing](https://github.com/haidrrrry/humanize-ai-writing) · ⭐30 · MIT · 更新于 2026-11-30
+**来源**：[haidrrrry/humanize-ai-writing](https://github.com/haidrrrry/humanize-ai-writing) · ⭐32 · MIT · 更新于 2026-11-30
 
 ### marian-kamenistak/linkedin-post-writing-skill
 
@@ -878,7 +878,7 @@
 
 **怎么用它搞钱**：按这套"声音校准＋反 AI 检查＋每周流程"帮客户搭 LinkedIn 写作系统，收搭建费；代运营用"每帖过 6 步质量门"当交付标准。
 
-**来源**：[marian-kamenistak/linkedin-post-writing-skill](https://github.com/marian-kamenistak/linkedin-post-writing-skill) · ⭐53 · MIT · 更新于 2026-11-14
+**来源**：[marian-kamenistak/linkedin-post-writing-skill](https://github.com/marian-kamenistak/linkedin-post-writing-skill) · ⭐55 · MIT · 更新于 2026-11-14
 
 ### Smith-2758/Humanizer-zh-academic
 
@@ -891,7 +891,7 @@
 
 **怎么用它搞钱**：学术写作润色服务——"严肃度＋角色确认后再改"当流程，按篇收费；"去 AI 味但保留学术严谨"可作学生向代写卖点。
 
-**来源**：[Smith-2758/Humanizer-zh-academic](https://github.com/Smith-2758/Humanizer-zh-academic) · ⭐33 · MIT · 更新于 2026-12-03
+**来源**：[Smith-2758/Humanizer-zh-academic](https://github.com/Smith-2758/Humanizer-zh-academic) · ⭐34 · MIT · 更新于 2026-12-03
 
 ### xcLee001/SonicVale
 
@@ -904,7 +904,7 @@
 
 **怎么用它搞钱**：接短剧配音单——"每角色绑同一音色＋批量生成"当流程，按集收费；多角色配音可打包进短剧代制服务。
 
-**来源**：[xcLee001/SonicVale](https://github.com/xcLee001/SonicVale) · ⭐662 · AGPL-3.0 · 更新于 2026-12-01 · X 介绍：[@TuyetloanP81840（2026-11-19）](https://x.com/TuyetloanP81840/status/2123328212700893554)
+**来源**：[xcLee001/SonicVale](https://github.com/xcLee001/SonicVale) · ⭐669 · AGPL-3.0 · 更新于 2026-12-01 · X 介绍：[@TuyetloanP81840（2026-11-19）](https://x.com/TuyetloanP81840/status/2123328212700893554)
 
 ### @KysonBuilds 去"抛光套话"：先让 AI 面试你，再建一份四层上下文文件
 
@@ -1083,7 +1083,7 @@
 
 **怎么用它搞钱**：英文润色/代写服务——把这套 skill 接进代写管线，"检测特征全过"当交付标准，按篇收费。
 
-**来源**：[jalaalrd/anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · ⭐640 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-02（GitHub API 核验；README 已读）
+**来源**：[jalaalrd/anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · ⭐667 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-02（GitHub API 核验；README 已读）
 
 ### misbahsy/anti-ai-slop
 
@@ -1096,7 +1096,7 @@
 
 **怎么用它搞钱**：把"改写 + 四关验收报告"打包成英文润色服务，验收报告就是信任状，按篇收费。
 
-**来源**：[misbahsy/anti-ai-slop](https://github.com/misbahsy/anti-ai-slop) · ⭐110 · MIT · 更新于 2026-11-27（GitHub API 核验；README 已读）
+**来源**：[misbahsy/anti-ai-slop](https://github.com/misbahsy/anti-ai-slop) · ⭐111 · MIT · 更新于 2026-11-27（GitHub API 核验；README 已读）
 
 ### distil-labs/distil-ai-slop-detector
 
@@ -1109,7 +1109,7 @@
 
 **怎么用它搞钱**：把"本地检测 + 人工复核"做成审稿服务的一环，或给代写客户出"AI 率检测报告"按次收费。
 
-**来源**：[distil-labs/distil-ai-slop-detector](https://github.com/distil-labs/distil-ai-slop-detector) · ⭐97 · Apache-2.0 · 更新于 2026-12-01（GitHub API 核验；README 已读）
+**来源**：[distil-labs/distil-ai-slop-detector](https://github.com/distil-labs/distil-ai-slop-detector) · ⭐98 · Apache-2.0 · 更新于 2026-12-01（GitHub API 核验；README 已读）
 
 ### EL4CTEO/blender-skills
 
@@ -1122,10 +1122,365 @@
 
 **怎么用它搞钱**：接"Blender 控镜 + AI 成片"代做——360° 资产转盘、实拍 VFX 植入按件收费；或帮团队搭 Blender×H3 工作站。
 
-**来源**：[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) · ⭐4669 · MIT · 更新于 2026-12-04（GitHub API 核验；README 已读；经 @superfang119 2026-12-04 帖引入）
+**来源**：[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) · ⭐6552 · MIT · 更新于 2026-12-04（GitHub API 核验；README 已读；经 @superfang119 2026-12-04 帖引入）
+
+### @waterkk0720 AI 味 11 种形态全拆解 + de-ai-writing Skill（2026-12-12）
+
+**核心提炼**
+- 底层判断：很多人让 AI 改稿越改越 AI，是因为只改表面词汇（「不是……而是……」这类）；AI 味在底层的「伪人逻辑」——句式结构、情绪转折、语气，要改这三层。
+- 11 种形态清单：1) 占位符搭建的「逻辑句」；2) 否定一个没人说过的观点；3) 预告式开头；4) 单字评价和没有参照的比较；5) 承诺腔和陪伴腔；6) 给对方的话打分；7) 动词形容词用得太狠、句子又太短；8) 情绪跳步（「怕，但更怕……」）；9) 车轱辘话；10) 标准答案感；11) 去 AI 味的过程中又长出新的 AI 味。
+- 配套 Skill（makarkee/de-ai-writing，本批 GitHub 条目已收）四维细则：结构逻辑腔、句法翻译腔、措辞用力过猛、语气与完美人设；按密度和语境设阈值（「不是 X 而是 Y」800 字内 3 次以上或明显与空气辩论才标记），防误杀正常表达。
+- 流程：默认先诊断（摘原句、标类型和原因）再问直接改还是只要报告；改写前强制自检防二次 AI 味；句长均匀度只报告不硬改；删空话后不编故事，只提示补素材位置；诊断报告含性价比最高的 3 处优先修改建议。
+
+**适用场景**：中文公众号/口播稿/文案作者，想先学会「一眼看穿」再谈改。
+
+**怎么用它搞钱**：拿 11 形态清单做改稿诊断服务的前置筛查——先出形态诊断报告再报价改写，客户看得见问题在哪。
+
+**来源**：[@waterkk0720 原帖（Article 全文已读）](https://x.com/waterkk0720/status/2131701473419620657) · 2026-12-12 18:43 北京 · 约 14.5 万浏览
+
+### @koffuxu 朱雀 10 万 Token 横评：去 AI Skill 到底哪家强（2026-12-08）
+
+**核心提炼**
+- 实测设计：把腾讯云 EdgeOne Makers 朱雀检测接入工具箱，对 shuorenhua、humanizer-zh、结构派 sepia 跑 19 轮，烧掉 100,960 个 Makers Token；靶子是朱雀综合置信度 86.62% 的横评长文和 99.99%（人工占比 0.0%）的 AI 热点文。
+- 结果：humanizer-zh 按 31 条中文模式改 10 处、保留图片和数字；shuorenhua 把横评文确切 AI 占比压低 4.9% 但漏一张配图，热点文只删三字；两者改完热点文仍 99.99%。sepia 加载 90KB 规范做结构重写，确切 AI 占比反从 30.6% 升到 35.3%。
+- 真正的变量是风格样本：作者原有 3 篇「风格样本」朱雀 AI 置信度 89.70%–93.22%（假样本），亲笔 5 篇确切 AI 占比全为 0.0%；亲笔样本 96 段平均 64.5 字、40 字以内短段近四成、句长大幅跳动。换入亲笔样本+量化规则后新稿段落均长 122.6→55.1 字、首段 AI 置信度 97.71%→60.29%，但整篇综合置信度仍 99.99%。
+- 结论：任何 Skill 都不能一键过检测——句子级润色改变不了词元概率分布；日常润色选 humanizer-zh，重磅长文可用 sepia 做结构体检；先清掉高 AI 率的假风格样本，真实踩坑动作比叠提示词重要。数字为作者单人实测，未经第三方复核。
+
+**适用场景**：纠结选哪个去味 Skill、或指望一键过朱雀的人。
+
+**怎么用它搞钱**：卖「风格样本清洗+量化规则」服务——帮客户用亲笔旧文建真样本库，比卖单个 Skill 更接近问题根源。
+
+**来源**：[@koffuxu 原帖（Article 全文已读）](https://x.com/koffuxu/status/2130104320041607348) · 2026-12-08 08:56 北京
+
+### @clark_tuning 19 句 AI 油腻口癖 + 双层 Prompt 实测（2026-12-12）
+
+**核心提炼**
+- 清单来源：母帖去重后 13 句网文/短剧油腻腔 + 6 个干货 AI 腔，共 19 句。
+- 第一层（情绪与动作）：禁情绪快捷键、假克制微动作/比较级、短剧装酷短句；替代为日常物理动作、环境物件和大白话。
+- 第二层（句式与黑话）：禁「不是……而是……」、宏大阶段话术、「算 XX 账」、「卡住/卡在」、「稳/顺手」及赋能、闭环、抓手、底层逻辑、全链路、颗粒度；替代动作是直说原因、具体变化、耗时/钱数/次数、具体报错步骤和可核对结果。Prompt 代码块还有第三层结构红线：禁四字小标题冒号排比、长短句混排、单段 1–3 行、说完事实即停、禁鸡汤和互动尾巴。
+- 实测代价：Gemini 4 Neon 两道 180 字短题，裸跑 1,262–1,850 tokens，加硬规则后 3,401–4,037 tokens（1.8–3.2 倍）——负向禁词与正向替代必须同时锁定，只禁不给替代会写得更僵。软肋：模型会照抄示例编假数字、为躲黑名单初稿变紧绷、长对话后规则注意力稀释。顺序上只用规则压骨架和初稿，不要写完再让 AI 全文润色。不适合番茄狗血短剧、霸总爽文。数字为作者自测。
+
+**适用场景**：中推干货、产品拆解、技术复盘、克制白描类写作。
+
+**怎么用它搞钱**：把双层 Prompt 做成账号文风护栏卖给干货号代运营——禁词+替代动作双锁定，交付时附 token 成本账。
+
+**来源**：[@clark_tuning 原帖（Article 全文已读）](https://x.com/clark_tuning/status/2131618011031183388) · 2026-12-12 13:11 北京
+
+### @trend033 中文去 AI 味 26 个 GitHub 项目六类选型图（2026-12-16）
+
+**核心提炼**
+- 六类分法：1) 日常改顺中文（Humanizer-zh 31 检查点保事实边界、ai-zixun/humanizer-zh 查主线与翻译腔带 8 份作者风格档案、qu-ai-wei 保不确定承诺、baibanbao/qu-ai-wei 带行号红笔批注）；2) 公众号（zh-humanizer-literary 缺事实回问不编造、khazix-writer 用真实经历替代泛例、Master-humanizer-skill 7 文体、OUBIGFA 两路+自有稿做样本）；3) 高风险文本先别乱改（natural-writing-skill 分开控强度与范围、lieflat 先检测确认后改、writing-standard-skills 19 场景）；4) 小说/论文/繁体（novel-anti-ai-polish、de-AIGC-skill 读知网维普报告、paper-humanizer-skill、speak-human-tw）；5) 作家/人物视角（按具体作品取样的作家 Skill、人物 Skill 换视角提问）；6) 自制个人文风（同类 3–20 篇稿统计句长段长标点口头禅、整本书提取写法要求每条规则有证据和例外）。
+- 选型测试法（可直接抄）：拿自己满意的旧文，选两款 Skill 用同一要求改稿，看是否保留口吻、事实和判断、不补经历/数据/案例；若改掉最舍不得删的句子，追问改后读者多知道和少知道了什么。
+- 诚实限定：作者明说没有把 26 个全部安装同稿实测，主要依据说明、规则和公开样例；本 Article 由 khazix-writer 重编。本批已按此图补收 qu-ai-wei、speak-human-tw、novel-anti-ai-polish 等仓（见 GitHub 条目）。
+
+**适用场景**：中文去味工具选型纠结户、给团队配工具的人。
+
+**怎么用它搞钱**：做中文去味工具选型咨询——按场景（日常/公众号/小说/论文/繁中）给组合方案+同稿盲测报告收费。
+
+**来源**：[@trend033 原帖（Article 全文已读）](https://x.com/trend033/status/2133190909051154576) · 2026-12-16 21:22 北京
+
+### @PandaTalk8 freee QA 团队把编辑规则写进 CLAUDE.md（2026-12-14）
+
+**核心提炼**
+- 问题定义：日本财税 SaaS freee 的 QA 团队（撰写 1,000 页产品手册、测试设计与缺陷报告）发现 AI 文「字字正确却视线打滑」——读者三秒走神。
+- 明确规则只有三类：禁高频名词结尾（体言止）造成的节奏碎片化；禁「主战场、双刃剑、灯塔、护城河」等空洞比喻；每指出一处违和表达，就让 Claude 抽象成可检查的否定规则写入 CLAUDE.md，把一次性纠错变成永久约束。
+- 落地三步：拿 5 篇最讨厌的 AI 初稿逐句标出想划走之处；改写成「禁止 X，改用 Y」的刚性条目，控制在 10–15 条；固化进项目根目录 CLAUDE.md 或写作 Skill，出稿前自检。
+- 注：浏览器初报的「先给结论/删连接词/具体数字/一段一事」在 Article 原文中均未出现，本条以原文为准。
+
+**适用场景**：团队文档、产品手册、技术写作的常驻规范。
+
+**怎么用它搞钱**：帮团队把编辑规范沉淀成 CLAUDE.md/Skill——一次性咨询费+后续维护，卖的是「纠错变永久约束」。
+
+**来源**：[@PandaTalk8 原帖（Article 全文已读）](https://x.com/PandaTalk8/status/2132339724891341128) · 2026-12-14 12:59 北京
+
+### @bei351009016 DeepSeek 官方自用写作 Skill 借来做个人版（2026-12-17）
+
+**核心提炼**
+- 发现：DeepSeek 官方仓库 deepseek-ai/deepseek-harness（MIT）里有其自用写作 Skill，路径 `.agents/skills/dsh-prose-standard/SKILL.md`，处理废话、重复表达、过度修饰、无意义推理。
+- 用法不是直接拿来改稿：把链接丢给 agent，要求它提取适用于中文写作的原则，结合你过去的表达习惯，创建专属去 AI 味 Skill；删除机械句式、空洞形容词、刻意金句和强行升华，保留个人语气、情绪、观点与具体细节。
+- 限定：帖子未展示该 Skill 的具体规则或实测效果；评论区指出其原为技术文档规范、偏简洁，迁移到中文文案需实测。
+
+**适用场景**：想从大厂内部规范起步做个人文风 Skill 的人。
+
+**怎么用它搞钱**：以官方规范为骨架+客户旧文做个人化 Skill，卖「专属去味 Skill 定制」。
+
+**来源**：[@bei351009016 原帖](https://x.com/bei351009016/status/2133252214999093594) · 2026-12-17 01:25 北京 · 仓库 deepseek-ai/deepseek-harness
+
+### @Future2030728 去味+文风四技能组合（2026-12-16）
+
+**核心提炼**
+- 论点：差距不在模型，在有没有装「去味+文风」两套系统。四个技能分工：1) avoid-ai-writing 去 AI 味审计（扫反转套壳「不是……而是……」、空洞形容词、段末总结句，改回真人说话；本批 GitHub 条目已收）；2) brand-voice 个人声音手册（从旧文抽句长、口癖、禁用词，写稿自动贴个人腔调）；3) copy-editing 文案精修（保留原意只做减法，长定语和官话压成短句）；4) social-copy 社媒短帖（前两行压出利益钩子、去掉铺垫说教、控制在折叠线内）。
+- 懒人搭配：总被说 AI 味先装 1；想形成个人风格必装 2；长文加 3，短帖加 4。
+- 装法与红线：把链接给 Muse，先读 README、审代码、报风险，确认后再装；去味只改表达，亲测和数据别让它编。除 avoid-ai-writing 外其余三个只有技能名、无仓库链接。
+
+**适用场景**：个人 IP 号、社媒+长文双线创作者。
+
+**怎么用它搞钱**：给创作者搭四件套（审计+声音手册+精修+短帖）并调好，按账号收费。
+
+**来源**：[@Future2030728 原帖](https://x.com/Future2030728/status/2133220857673633938) · 2026-12-16 23:21 北京
+
+### @lixingyao369 自认克制的稿子仍扫出 4 处（2026-12-14）
+
+**核心提炼**
+- 实操：装 de-ai-writing 后扫自己当晚稿件，扫出 4 处——预告式报数开头；四段同骨架的过度工整；一口气六项顿号罗列（标准为三项以上即标）；结尾短句金句构成二次 AI 味。
+- 改法：实际改三处——删报数、六项砍到三项、结尾金句换实在话；四段同骨架因分类稿需要结构而保留（Skill 本身要求按密度和语境判断、不吹毛求疵）。
+- 价值判断：从禁用词表升级为检查结构、节奏和语气；工具先列问题再问是否修改，缺素材只提示补充、不替作者编造。限定：只跑了这一篇，改后效果无人验证。
+
+**适用场景**：发稿前自检、分类/清单类稿件。
+
+**怎么用它搞钱**：发稿前诊断服务——4 处定位+改法清单就是可交付的质检报告。
+
+**来源**：[@lixingyao369 原帖](https://x.com/lixingyao369/status/2132415659774496911) · 2026-12-14 18:01 北京 · 工具 makarkee/de-ai-writing（本批 GitHub 条目已收）
+
+### @hchuao humanizer-multilingual 治直译腔（2026-12-16）
+
+**核心提炼**
+- 问题：英/日文区账号的「伪外语腔/直译味」——语法全对，但当地人一眼看出是翻译的。
+- 三个优点：按本地习惯排雷、不拿英文规则硬套，专抓各语种易露馅的隐形翻译腔；删多余主语、顺口语，把生硬长句改成当地人刷推的随手口语；不误杀好文案，自带真人文案对照库，不把有感染力的句子改干巴。
+- 用法：给 Muse 的指令大意——读取并装上该仓库多语言去 AI 味技能，日文草稿按日本本地表达抓多余主语和翻译腔，英文区用原版英文去 AI 味习惯改地道口语。仓库 finestructure-ai/humanizer-multilingual 覆盖西/葡/法/德/意/希伯来/阿拉伯/俄/日/中文（卡片描述未列英文），仅 4★、MIT，未达独立收录线，随帖记录。
+
+**适用场景**：做英/日等外语区账号、出海社媒运营。
+
+**怎么用它搞钱**：外语账号文案本地化——按目标语言母语习惯重构句式而非逐句翻译，按账号月费。
+
+**来源**：[@hchuao 原帖](https://x.com/hchuao/status/2133115760583352397) · 2026-12-16 16:23 北京
+
+### @noahcracknelll 个人风格 .md 五步法（2026-12-16）
+
+**核心提炼**
+- 五步：1) 列出 AI 一贯写错什么的清单；2) 把清单给 AI，并喂入全部真实写作（Slack、emails、docs 等）；3) 让 AI 生成一个「像我这样写」的 .md 文件；4) 用 /unslop skill 把该文件和示例 humanize 去味；5) 自己审 .md，砍掉 fluff（空话）。
+- 口径诚实：作者称这是「目前最接近的一次」（This is the closest I've gotten），不是已完全对齐；/unslop 只有技能名、无仓库链接。
+
+**适用场景**：想让 AI 写得像自己、已有大量真实文本沉淀的人。
+
+**怎么用它搞钱**：个人风格档案定制——收客户旧文生成风格 .md+去味+人工审，卖给 IP 号和高管账号。
+
+**来源**：[@noahcracknelll 原帖](https://x.com/noahcracknelll/status/2133183700867158264) · 2026-12-16 20:53 北京
+
+### @0xcloudvex Grok Build 系统提示里的写作禁词表（2026-12-17）
+
+**核心提炼**
+- 出处：xai-org/grok-build（Apache-2.0）文件 `crates/codegen/xai-grok-agent/templates/prompt.md`，作者称「今年最好的 anti-AI-slop 指南藏在 SpaceXAI 的 Rust 仓库里」。
+- 禁词：Bottom Line:、delve、foster、leverage、it's worth noting、importantly；禁句式「This isn't about X. It's about Y.」，且不许用对比框架立论，连「X, not Y」也算；不许自造缩略词/行话标签；不许编造人名或从用户名推断人名；只有工具输出支持时才能声称已完成/已修复/已测试。
+- 可直接贴进自定义指令的 5 句：先给答案再给细节；避开 delve/leverage/it's worth noting 类罐头短语；只在真查过时才说已完成/已测试；字面陈述事实，不造比喻和 catchy 标签；能从上下文回答就直接答，不要反问。
+
+**适用场景**：英文写作/Agent 自定义指令的常驻护栏。
+
+**怎么用它搞钱**：把大厂系统提示的写作规范蒸馏成团队 style guide 模板打包出售或做咨询交付物。
+
+**来源**：[@0xcloudvex 原帖](https://x.com/0xcloudvex/status/2133279510644801624) · 2026-12-17 03:14 北京
+
+### @Vannok1 79k 星 humanizer 实测：200 词求职信只改 6 处（2026-12-13）
+
+**核心提炼**
+- 测试条件：Claude 只收到「写 200 词」的 plain request、无风格指令，实习经历为虚构；作者额外加一条规则——申请人的每个事实原样保留。喂给基于 Wikipedia AI 写作识别指南、查 26 种模式的 humanizer skill，只改了 6 处，最突出的是砍复杂词、改成真人实际会写的说法。
+- 边界：其 README 自承检测器仍会标记其大部分输出，它是为真人读者编辑的。作者结论：两版都读了，会发 humanizer 版——招聘者读的是信，不是检测器分数。
+- 启示：无风格指令的原文 AI 味本就不重时，skill 增量有限；去味的价值在读者感受，不在过检测。79k 星为作者说法，帖内未附仓库链接。
+
+**适用场景**：求职信、邮件等短文本润色预期管理。
+
+**怎么用它搞钱**：短文本润色服务卖「读者向编辑」而非「过检测承诺」，避免效果纠纷。
+
+**来源**：[@Vannok1 原帖](https://x.com/Vannok1/status/2131856881589059762) · 2026-12-13 05:01 北京
+
+### @superfang119 MiniMax H3 169 篇避坑全书：治蜡像脸与假口型（2026-12-15）
+
+**核心提炼**
+- 定位：其 H3 连载的增量索引版《别再按秒烧钱抽 AI 视频了：3G 老卡和 Mac 都能跑通》，8 条真相+3 套配方，数字均为作者单人实测、未经第三方复核。
+- 治假感的几条：动作自然别多写 slowly/gently（作者称慢词造成 73%「站桩木偶脸」，删慢词+挂 15KB 引导向量动作幅度增 61.1%）；别套带字导演色卡、别写 free from environmental color cast（易召唤伪汉字/影楼死白平光蜡像脸，改无字真剧照+4:1 侧逆光+后期 FFmpeg 分离调色，溢色 40.8%→1.54%）；不要用 no music / Do not speak 禁音乐或说话（CFG 1.0 下否定词 50%+ 反向触发，改三层声景契约写 non_diegetic_music: N/A+闭口状态动作）；3D 控镜别只导 Depth 图拉满权重（改高反差线框图只锁前 15% 步数）。
+- 配方二（治蜡像脸/假口型/木偶演技三步）：禁带字色卡、删 slowly/gently/free from environmental color cast，用无字剧照+4:1 有源侧逆光；露脸对白强制连 48kHz 纯音频引导、只连 audio 不叠 image 槽位（唇音相关 -0.27→+0.72），动作僵硬叠 --dial h3_motion:hold；重风格偏色放后期，CPU FFmpeg colorbalance 锁中间调（参数 ≤ ±0.03 + :pl=1）。
+- 其余真相覆盖显存（3GB 显存+8GB 内存跑 768p）、超分干裂纹、15 秒以上滑窗长镜、AMD/Mac 方案；配方一为六档电脑选型，配方三为控镜帧率/帧数底线（参考视频锁 24fps、单镜帧数档位、后期统一 48kHz 封装）。Article 未给 GitHub 链接，只有工具名。
+
+**适用场景**：本地跑 H3 做 AI 短剧/广告、被蜡像脸假口型折磨的人。
+
+**怎么用它搞钱**：本地 H3 工作站搭建+治假感调参服务——按机器档位给选型与配方，收搭建费。
+
+**来源**：[@superfang119 原帖（Article 全文已读）](https://x.com/superfang119/status/2132811643390411144) · 2026-12-15 20:14 北京
+
+### @loi_jinli 活人感=主动制造瑕疵 + 15 个写实仓库清单（2026-12-15）
+
+**核心提炼**
+- 替换法（核心可抄）：不写「皮肤白皙细腻、五官精致、笑容甜美」，改写毛孔隐约可见、T 区微微出油、笑时眼角细纹；不写「眼神灵动、动作自然、温柔看镜头」，改写不规律眨眼、视线短暂游离、呼吸时肩膀轻微起伏；不写「电影级画质、专业摄影、完美构图」，改写 iPhone 前置摄像头、轻微失焦、手持抖动、构图略偏；有参考图后过度描述五官和穿搭反而易变脸——脸交给参考图，文字只管动作和表演。
+- 15 个仓库三类：防换脸/去塑料感/微表情（liangdabiao/realistic-portrait-video、xiaoan13joy/realistic-video-prompts、AtlasCloudAI/awesome-seedance-2.5-prompts-skills、gutouy/seedance25-prompt-optimizer、gbeyrouti/seedance-prompting-claude-skill、zhouwei713/facial-expression-prompting、zhouwei713/seedance-prompt）；提示词库（uniqaiapp/awesome-ai-video-prompts、refvid/awesome-reference-to-video-prompts、velokey-ai/awesome-seedance-2.5-prompts、cclank/lanshu-awesome-ai-video-kit、LearnPrompt/awesome-seedance）；真人自拍/竖屏/短剧（vargHQ/skills、dylanpakd-cyber/lazyreel、jnMetaCode/ai-shortfilm-prompts）。各库 star 未逐个核验，清单为作者整理。
+- 同主题二手整理帖 @chuhaiaaa（12-16）三坑与此一致（参考图与文字冲突、唯美温柔高级感触发磨皮、越追求完美画质 AI 味越重），并提醒合集引流帖质量参差、参考图须有授权、真实感只是及格线留存靠剧本钩子；因二手转述不另立条目。
+
+**适用场景**：AI 短剧、真人感口播、竖屏自拍类生成。
+
+**怎么用它搞钱**：真人感提示词模板包——瑕疵替换表+15 库整合 Skill，卖给短剧/口播团队。
+
+**来源**：[@loi_jinli 原帖](https://x.com/loi_jinli/status/2132738224304820708) · 2026-12-15 15:23 北京
+
+### @PromptLabCN AI UGC 广告四阶段：零盗脸+锚点锁脸锁声（2026-12-14）
+
+**核心提炼**
+- 阶段 1 先抓爆款再拆解：ugcformats.com 接入 Gemini/Claude Code 搜钩子、形式、文案和时长指南；Apify MCP 抓 TikTok/Instagram/Pinterest 细分关键词、评论和视频链接；爆款广告喂视觉模型提取脚本、钩子、先给结果的结构和视觉对比。
+- 阶段 2 文本重建零盗脸人物：存 2–3 张符合品牌与房间氛围的创作者照片，让 Gemini 把姿势、光线、皮肤质感、头发、颜色和背景转成纯文本，仅凭文本生成全新人物，产品图和房间背景同法。
+- 阶段 3 锚点锁一致：先打磨干净开场片段并锁为锚点，把该视频、角色图和音频传入 Seedance 2.5 每个后续片段，锁同一张脸、同一房间、同一声音；声音跑偏就静音换 ElevenLabs/MiniMax，再垫轻量 Suno 配乐。
+- 阶段 4 对齐竞品节奏：把素材库竞品广告喂 Claude 逐帧扫描，对齐字幕字体、图标和剪辑节奏，切掉 AI 口播死寂；自然流 UGC 用干净字幕、紧凑跳剪、少量 emoji。帖中「电商品牌每月赚数百万人民币」无品牌账本核验，不作数。
+
+**适用场景**：跨境/电商品牌 AI UGC 广告批量生产。
+
+**怎么用它搞钱**：AI UGC 广告代做——拆爆款+零盗脸人物+锚点锁一致+节奏对齐，按条或按月收费。
+
+**来源**：[@PromptLabCN 原帖](https://x.com/PromptLabCN/status/2132287236544897300) · 2026-12-14 09:31 北京
+
+### @seanxyue AI 视频像真拍七条（2026-12-16）
+
+**核心提炼**
+- 七条原文：1) 每镜头只保留 1–2 秒；2) 暗房+单一真实光源（台灯或机器辉光）；3) 多拍手、背和脚，少拍脸；4) 从自己房间和产品的真实照片起帧；5) 写 filmed on a good phone，不要写 cinematic 或 8K；6) 先检查每张角色图是否有完美皮肤、平光等 AI 感；7) 加轻微颗粒和脚步声、拉链声等真实声音。
+
+**适用场景**：产品实拍感短视频、UGC 风格广告。
+
+**怎么用它搞钱**：把七条做成拍摄/生成检查表打包进 UGC 代做流程，交付前逐条验收。
+
+**来源**：[@seanxyue 原帖](https://x.com/seanxyue/status/2133049484670357952) · 2026-12-16 12:00 北京
+
+### @Aaron_Lallaa three.js 布局锁机位治假感：AI 偶像团 MV $11.58–$26.20/支（2026-12-13）
+
+**核心提炼**
+- 成果口径：虚构 K-pop 风格六人女团 siren.exe 已有 4 支完整 MV，每支约 3.5 分钟、25–37 个 AI 片段，视频生成成本 $11.58–$26.20/支（不含人工/订阅）；Claude Code 跑大部分流水线，作者写 brief、选 take、给修改意见。
+- 流水线：歌先行（Suno v6，长多音节押韵链歌词，每版先 Whisper 转写与歌词比对）→ 角色参考表（Google Flow+Nano Banana，每名成员标志色贯穿头发/服装/灯光）→ three.js 全片布局（代码搭场景、简易人形跳舞、真实机位运动、按节拍网格剪切，本地免费渲染；布局决定谁唱哪句、机位、场景和切点，后作「一句歌词一个镜头」）→ Wan 逐片段生成（输入成员参考表+6–10 秒布局切片+同段歌曲+逐秒动作清单，提示词写明布局只作场景/灯光/机位粗引导、动作另行逐秒写，避免照抄僵硬 3D 人形；歌曲切片是口型同步关键）→ 组装 QA（裁到歌曲精确时槽、查口型、歌词用 SAM 2 抠人只放无人区域）。
+- 数字与坑：逐帧关节速度脚本把明显过快帧 1,651→242；脚滑总量约 70 米→3 米以内（对成片改善未测）；Wan 720p 仅图片参考 $0.05/秒、加参考视频 $0.10/秒，布局视频使单价翻倍，改为每轮先拿真实片段报价；3D 布局的卡通/塑料感会渗入生成，需另传写实场景静帧；模型会把提示词文字画进画面（曾把 0.0-5.3 s 写到墙上），LED 墙文字须逐字写明；480p 生成后放大成本约减半；已知瑕疵包括大远景六人变 7–8 人、耳语句闭唇。
+
+**适用场景**：AI MV、舞蹈/多人站位类视频、需要机位与节拍精确控制的生成。
+
+**怎么用它搞钱**：AI MV/虚拟偶像内容代做——布局锁定+逐秒动作清单的流水线就是报价底气，按支收费。
+
+**来源**：[@Aaron_Lallaa 原帖（Article 全文已读）](https://x.com/Aaron_Lallaa/status/2131812896023728178) · 2026-12-13 02:06 北京
+
+### AIScientists-Dev/academic-humanizer
+
+**核心提炼**
+- 解决什么问题：市面 humanizer 是给博客/营销文案做的，拿去改论文和基金申请会把学术写作赖以立足的精确措辞一起磨平。这个 skill 专改论文与 grant proposal（NSF/NIH 路线）：去 AI 腔的同时保住作者声音、数字、引用和论断原样。
+- 核心用法：校准方法值得抄——让 AI 把自己的初稿与团队已发表论文/已中标申请逐处对比，差异人工过一遍，沉淀成改写规则；用它时把 AI 辅助初稿喂进去，输出去套话（"In recent years..."式开头、膨胀措辞、超长句）后的版本，claim/number/citation 不动。
+- 什么时候用 / 常见坑：写英文论文、基金本子、学术博客时用。作者明确边界：这是清晰度与声音的编辑辅助，不做绕检测、不加假新颖性；README 徽章标 MIT，但 GitHub API 许可证未识别（NOASSERTION），商用前先看仓库 LICENSE 文件确认。
+
+**适用场景**：写英文论文/基金申请的研究者、帮客户润色学术稿的团队。
+
+**怎么用它搞钱**：学术润色服务——给留学生、青年教师、科研团队做论文/基金本子的 AI 初稿去味+保真润色，按篇或按字数收费，卖点是"数字引用一个不动"。
+
+**来源**：[AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) · ⭐7682 · README 标 MIT（API 未识别） · 更新于 2026-12-10（GitHub API 核验；README 已读）
+
+### zenstory-ai/oh-story-claudecode
+
+**核心提炼**
+- 解决什么问题：AI 写网文最怕两件事——长篇写着写着设定崩了、通篇 AI 腔读者出戏。这个 14-skill 包把网文全流程装进编程 Agent：扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图，去味是其中独立一环。
+- 核心用法：去味走 `/story-deslop`（或 `/去AI味`）：先用本地脚本扫描高频 AI 句式，标出行号、片段与改写方向，再由 Agent 顺上下文把总结腔、空泛套话改回具体对话、判断和现场反应；README 给了对照示例（人工构造反例命中 7 处、正文同场戏零命中）。长篇记忆靠文件系统：设定/大纲/正文/追踪分目录，`追踪/_tracking-state.json` 记状态卡、伏笔、角色状态与双时间线，换会话能接着写；62 份五段题材包（38 长篇 + 24 短篇）按排纲/写正文分节读取。
+- 什么时候用 / 常见坑：做网文/短篇连载、短剧剧本批量生产时用，日常 5 个 skill 够（story-setup + 长/短篇写 + story-deslop）。作者提醒：去味目标是读者读着自然，朱雀等外部检测器只作自测参考，清完句式不保证检测器不标红。
+
+**适用场景**：网文作者、短剧/漫剧剧本团队、用 Agent 批量产连载内容的人。
+
+**怎么用它搞钱**：网文/短剧剧本代产——扫榜+拆文+正文+去味一条线接单，按章或按部收费；或把题材包+去味流程做成付费模板包卖给写手。
+
+**来源**：[zenstory-ai/oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) · ⭐9480 · MIT · 更新于 2026-12-16（GitHub API 核验；README 已读）
+
+### Raymondhou0917/speak-human-tw
+
+**核心提炼**
+- 解决什么问题：繁体中文（台湾）稿子字都对、却不像人讲的话；简体去味工具还会把台湾用语改成大陆用语。这个 skill 专校繁中：抓 35+ 种 AI 中文写作痕迹，顺手把中国用语和半形标点改成台湾写法，附交稿前自检打分表。
+- 核心用法：顺序写死——先保住事实 → 再清掉 AI 味 → 最后才加人味；给 Claude Code/Codex/Cursor 等能读 Markdown 的 Agent 用，场景覆盖电子报、社群贴文、销售页、客服回信、简报、公告、Email；带 42-case benchmark 可自测。README 有真人手写 vs AI 代写对照案例（2024 手写电子报判定无 AI 痕迹、AI 代写回复抓到 6 处）。
+- 什么时候用 / 常见坑：做台湾/繁中市场内容时用。作者定位说得很直白：这是校对工具，帮你抓毛病给改法，没法从零生出个人风格；要不要采用、怎么补回自己的经验得自己判断。
+
+**适用场景**：面向台湾/繁中读者的内容创作者、跨境团队的繁中运营。
+
+**怎么用它搞钱**：繁中内容本地化服务——帮出海团队把简中/AI 稿改成台湾人味的电子报、销售页、社群文案，按篇收费，差异化就是"用语+标点+人味"三件套。
+
+**来源**：[Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) · ⭐1278 · MIT · 更新于 2026-12-16（GitHub API 核验；README 已读）
+
+### LifelongLazyLearner/qu-ai-wei
+
+**核心提炼**
+- 解决什么问题：简体中文 AI 稿生硬、套话多，改的时候又怕把原意和自己的口吻一起改没。这个 skill（v0.10.1）专改简中：尽量保留原意和口吻，改稿时按同一套规则检查全文数字、引用和前后关系。
+- 核心用法：安装 `npx skills@1.10.1 add https://github.com/LifelongLazyLearner/qu-ai-wei`（需 Node.js 22.20.0+、npm、Git），装完新建会话把脱敏文字贴在改稿指令下发给助手；没装也能先用仓库里的短提示词试（短提示词不含其规则）。README 用三篇虚构样稿做盲选对照（短提示词版 vs qu-ai-wei 版），并诚实标注两版都没写出的意思还得人补。
+- 什么时候用 / 常见坑：公众号、通讯、口播稿等简中长文改稿时常驻。坑：skills.sh 预览可能滞后，装完要核对目录里除 SKILL.md/VERSION 外还有 references/ 6 份文件和 agents/openai.yaml，旧版 CLI 只装 SKILL.md 的要重装。
+
+**适用场景**：简中内容创作者、公众号/通讯作者、内容团队。
+
+**怎么用它搞钱**：中文改稿服务——接公众号、品牌通讯的 AI 初稿去味单，卖点是保口吻+查数字引用，按篇收费；或把盲选对照法做成改稿质量验收环节打包进代运营。
+
+**来源**：[LifelongLazyLearner/qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) · ⭐1131 · MIT · 更新于 2026-12-16（GitHub API 核验；README 已读）
+
+### seyedehsanhadi/sloptrim
+
+**核心提炼**
+- 解决什么问题：Agent 写完稿子没人把关 AI 腔，等人读出来已经发出去了。这个本地检测器在 Agent 保存文件时就给散文打分、标出命中片段要求修掉——纯 Python 标准库、无网络、无模型，文本不出本机。
+- 核心用法：装成命令行工具+Agent 插件后，支持的文件编辑工具保存时自动评分（提取散文前 262,144 字符；纯文本上限 512KB、支持的压缩包 4MB，.docx 也能读出打分）；只评散文不评代码；README 演示里一份文件 45 分、修完复读 15 分；带 369 个测试和 patterns 清单。
+- 什么时候用 / 常见坑：用 Agent 批量产文、想在保存环节加一道自动质检门时用。坑：它只检测打分、不改写，改还是 Agent/人的活；作者声明无网站无托管版，网上同名服务与本项目无关，别下错。
+
+**适用场景**：Agent 内容流水线、团队写作规范落地、隐私敏感文本。
+
+**怎么用它搞钱**：给内容团队搭"保存即质检"的 Agent 流水线——去味检测门+自动打回重写，按项目收费；或把打分报告做成代运营交付的质量凭证。
+
+**来源**：[seyedehsanhadi/sloptrim](https://github.com/seyedehsanhadi/sloptrim) · ⭐453 · Apache-2.0 · 更新于 2026-12-02（GitHub API 核验；README 已读）
+
+### NulightJens/humanizer-stack
+
+**核心提炼**
+- 解决什么问题：多数 humanizer 只修词，而词层指纹衰减最快（GPT 5.4 已大幅减少破折号、微调能把文体检测从 97% 打到 3%）。这个包做两遍：第一遍修词句，第二遍修结构——因为研究说耐久指纹在结构层。
+- 核心用法：Pass 1 humanizer（词与措辞，含 copy-tells 清单：破折号、炒作词、翻案句）→ Pass 2 structural-humanizer（话语结构，附 StoryScope 研究蒸馏的 30 个核心特征及出现率、按体裁选审计项的 genre-calibration、确定性扫描脚本 structural_scan.py）；另有 copy_scan.py 扫机械型文案痕迹。顺序不能反：先词后形。
+- 什么时候用 / 常见坑：对外文案、故事、长文改到"词都干净了还是像 AI"时上第二遍。依据的 StoryScope 研究（Russell et al. 2026，61,608 篇）只用话语层特征检出 AI 文本 F1 93.2%，专业表层改写只让检测降 1.6 个点——数字为作者引述研究，未独立核验。许可证 API 未识别（NOASSERTION），商用前确认。
+
+**适用场景**：英文对外文案、品牌故事、长文内容团队。
+
+**怎么用它搞钱**：英文文案深度去味服务——表层+结构双遍改写打包收费，比只换词的 humanizer 贵一档，卖点是"结构层也过"。
+
+**来源**：[NulightJens/humanizer-stack](https://github.com/NulightJens/humanizer-stack) · ⭐418 · 许可证未识别 · 更新于 2026-07-24（GitHub API 核验；README 已读）
+
+### Aboudjem/humanizer-skill
+
+**核心提炼**
+- 解决什么问题：改稿前不知道到底哪几个词出卖了 AI，改完也不知道有没有把数字日期改丢。这个 skill 先把像机器写的词逐个引出来，再改写；配套 CLI 给 0–100 分（越低越像人）并做事实保真检查。
+- 核心用法：`npx skills add Aboudjem/humanizer-skill -g`，在 Agent 里 `/humanizer --file draft.md --voice casual`，五种声音可选；CLI 报告先给结论再给 "Fix first" 清单（例：19 个套话词扣 40 分、句长 13–37 词太均匀扣 16.8 分），`compare --check-facts` 会让丢了数字/日期/版本/URL 的改写直接失败；自带示例从 57 分改到 6 分、7 个事实全保留。55 种 AI 写作模式，单 Markdown 文件不绑模型。
+- 什么时候用 / 常见坑：发 README、博客、邮件前过一遍。作者明确：这不是 AI 检测器，也不承诺过检测；文件默认不改，加 `--mode edit` 才落盘。
+
+**适用场景**：英文博客/README/邮件作者、开源项目维护者。
+
+**怎么用它搞钱**：英文内容润色服务——带分数报告和事实保真凭证交付，按篇收费；或给开源项目做 README/发布文案去味打包。
+
+**来源**：[Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) · ⭐346 · MIT · 更新于 2026-12-16（GitHub API 核验；README 已读）
+
+### conorbronsdon/avoid-ai-writing
+
+**核心提炼**
+- 解决什么问题：英文稿 AI 腔重，又不知道改哪、改完算不算过。这个 skill 审计+改写一体：标出 AI 写作模式（AI-isms），支持只检测、就地编辑两种模式，还能带 voice profile 保个人文风。
+- 核心用法：装进 Claude Code/Codex/OpenClaw/Hermes 等 agentskills.io 兼容 Agent；四种模式——Rewrite（默认，标模式后最多两轮编辑并验证、只给一版终稿）/ Detect（只标不改，分清真问题与判断题）/ Edit（就地最小改动、保住已像人的段落，代码与配置拒绝改）/ Structure（只审计结构：节拍顺序、论点出现位置与次数、线索是否收束、跑题数、指代具体还是含糊，不打分不改写）；voice profile 五档（casual/professional/technical/warm/blunt）与受众 profile 分开设；自带 detector 引擎按类别标模式并打分（演示段落标 13 处、改后 0/100），也有 npm 包 avoid-ai-writing-detector 可单独跑。规则与检测器按英文校准，其他语言看社区适配版。
+- 什么时候用 / 常见坑：英文对外文案、博客、产品文案发布前审计。作者把丑话说前头：这是信号不是证据，人赶 deadline/写不熟体裁/用第二语言也会写出这些模式，别拿分数单独做评分、学术诚信、招聘、发表、归因决定。经 @Future2030728 2026-12-16 帖引入（与文风系统组合使用）。
+
+**适用场景**：英文内容团队、独立开发者、做海外产品的运营。
+
+**怎么用它搞钱**：英文文案审计服务——批量扫客户博客/落地页出 AI 味报告+改写，按站或按篇收费；detector 可嵌进交付流水线做质检门。
+
+**来源**：[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) · ⭐6767 · MIT · 更新于 2026-12-16（GitHub API 核验；README 已读；经 @Future2030728 帖引入）
+
+### mahaonanStart/novel-anti-ai-polish
+
+**核心提炼**
+- 解决什么问题：网文 AI 稿句式骨架和真人网文差一截，朱雀检测一扫就红，人工逐章改又慢。这个 skill（墨灵团队 InkSpire 开源，v18.3.0）用 650 部 LLM 出现前的经典中文网文训统计语言模型，本地毫秒级体检稿子离真人网文有多远，再给润色建议。
+- 核心用法：纯 Python 标准库零依赖，单章约 15ms 本地体检；三种模式——快速/深度/朱雀报告定点微调；硬门禁写死数值（H650 ≤ 9.25 滑窗、TTR ≤ 49.5% 的 P0 守卫），另有 103 份真实朱雀报告增量守卫；设计目标 3–4 步、1–2.5 分钟出稿拒绝多轮空转。README 给了同段古风草稿精修前后朱雀截图（100% AI 特征→100% 人工特征，作者自测、配 Gemini-4-Hydrogen）。
+- 什么时候用 / 常见坑：网文/短篇连载批量精修、过朱雀自测时用。坑：效果依赖旗舰模型润色，本地脚本只管量化体检与排版清理；许可证为 Non-Commercial 非商用，拿去接单前先确认授权。经 @unity25803 2026-12-17 帖引入。
+
+**适用场景**：网文作者、短剧/漫剧剧本团队、连载内容生产者。
+
+**怎么用它搞钱**：网文精修服务——按章体检+定点微调收费（注意非商用许可证，先谈授权或只自用提效）；体检报告本身可做交付凭证。
+
+**来源**：[mahaonanStart/novel-anti-ai-polish](https://github.com/mahaonanStart/novel-anti-ai-polish) · ⭐61 · Non-Commercial（非商用） · 更新于 2026-12-06（GitHub API 核验；README 已读；经 @unity25803 帖引入）
+
+### makarkee/de-ai-writing
+
+**核心提炼**
+- 解决什么问题：中文稿 AI 味到底多重、重在哪，凭感觉说不清。这个 skill 把 23 项去重分级特征（F01–F23）做成 10 分制加权打分：发文章/公众号草稿/口播脚本过去，逐条排查给分项明细，再决定直接改还是只要诊断报告。
+- 核心用法：特征按置信度分 S 级强信号（单项上限 1.5–2.0 分：翻案腔/虚空立靶、预告式开头、导师腔、二次 AI 味）/A 级（1.0–1.2：翻译腔、情绪跳步、完美端水、硬拔高）/B 级（0.5–0.8：顿号罗列、段段金句、「你值得」结尾）/O 级观察项（句长均匀只报告）；带防误杀阈值（如「不是 X 而是 Y」800 字内 3 次以上或虚空立靶才计分）；两步分支——先给总分+扣分明细+原句定位，改则优先拆 S/A 级，改完自动复评给改前 vs 改后对比。
+- 什么时候用 / 常见坑：中文稿发布前自检、给客户稿做诊断报告时用。防二次 AI 味设计值得抄：改后强制 F05 自检防换成新模板腔，句长均匀严禁硬改，缺真实案例留白提醒作者补、绝不代编。暂无 LICENSE。经 @lixingyao369 2026-12-14 实操帖引入（自认克制的稿子仍扫出 4 处）。
+
+**适用场景**：公众号/口播稿作者、内容团队质检、改稿服务交付。
+
+**怎么用它搞钱**：中文稿 AI 味诊断服务——10 分制报告+高分项改写打包收费，分数对比就是交付凭证。
+
+**来源**：[makarkee/de-ai-writing](https://github.com/makarkee/de-ai-writing) · ⭐55 · 暂无 LICENSE · 更新于 2026-12-14（GitHub API 核验；README 已读；经 @lixingyao369 帖引入）
 
 ## 更新日志
 
+- 2026-12-17（早档）：新增 27 条——X 17 条（@waterkk0720 AI 味 11 形态+de-ai-writing 四维，12-12；@koffuxu 朱雀 10 万 Token 横评三 Skill、假风格样本才是变量，12-08；@clark_tuning 19 句油腻口癖双层 Prompt+token 1.8–3.2 倍实测，12-12；@trend033 中文去味 26 项目六类选型图+同稿盲测法，12-16；@PandaTalk8 freee QA 规则写进 CLAUDE.md 三步，12-14；@bei351009016 DeepSeek 官方 dsh-prose-standard 借做个人 Skill，12-17；@Future2030728 去味+文风四技能组合，12-16；@lixingyao369 自认克制稿扫出 4 处，12-14；@hchuao humanizer-multilingual 治直译腔，12-16；@noahcracknelll 个人风格 .md 五步，12-16；@0xcloudvex Grok Build 禁词表，12-17；@Vannok1 humanizer 200 词求职信只改 6 处，12-13；@superfang119 H3 169 篇避坑全书治蜡像脸假口型，12-15；@loi_jinli 活人感瑕疵替换法+15 仓库清单，12-15；@PromptLabCN AI UGC 四阶段零盗脸锚点锁脸，12-14；@seanxyue AI 视频像真拍七条，12-16；@Aaron_Lallaa three.js 布局锁机位 AI MV $11.58–$26.20/支，12-13；22 帖经 fxtwitter API 逐条直读核验、Article 全文已读，浏览器报告偏差已按原文纠正：PandaTalk8「先给结论」等四条原文未见、koffuxu 结论非「改写幅度与信息增量」、PromptLabCN 阶段 2/4 实为文本重建零盗脸与对齐竞品节奏、seanxyue 实为七条）；GitHub 10 个（zenstory-ai/oh-story-claudecode 9480★ MIT、AIScientists-Dev/academic-humanizer 7682★、conorbronsdon/avoid-ai-writing 6767★ MIT、Raymondhou0917/speak-human-tw 1278★ MIT、LifelongLazyLearner/qu-ai-wei 1131★ MIT、seyedehsanhadi/sloptrim 453★ Apache-2.0、NulightJens/humanizer-stack 418★、Aboudjem/humanizer-skill 346★ MIT、mahaonanStart/novel-anti-ai-polish 61★ 非商用、makarkee/de-ai-writing 55★ 暂无 LICENSE；README 均已读，star 与更新时间当日 API 核验；文档关键词 humanize ai video 最高 3★、de-ai prompt 仅 OUBIGFA 已入库，补充词 unslop/humanizer skill/anti ai slop/去AI味 命中）；另刷新老条目 star（blader/humanizer→81492、Humanizer-zh→25087、lieflat-less-ai-tone→10909、EL4CTEO/blender-skills→6552、human-writing→5001、sepia→4104、shuorenhua→3103、lieflat-gongwen→3030、AIWriteX→2449、theclaymethod/unslop→1363、OUBIGFA→1057 等，来源行已更新）；未收：@Lam_Xcom 7 提示词与 @zhouluobo 10 指令清单在图卡/串内、原文文本读不到未核验不硬收，@chuhaiaaa 二手整理并入 @loi_jinli 条目，@zaihexx 完整提示词在外链群、帖内结构过薄记信号，@unity25803 介绍 novel-anti-ai-polish 与 GitHub 条目合并；设计/UI 类去味按先例不收（heydamir/unslop 30939★、erkamyaman/unslop-anything 4164★、Nutlope/hallmark 70850★ 等）；hylarucoder/ai-flavor-remover 1224★ 因 2025-04 后未推送过滤；20 组中英文关键词×Latest+since:2026-12-04，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：去AI味/AI味/真人感 AI视频/AI slop writing 四组未翻到 12-04 边界，12-04~12-12 低互动方法帖可能漏检，覆盖至约 12-17 09:00
 - 2026-12-04（早档）：新增 9 条——X 5 条（@superfang119 Three.js×H3 总纲 56 组/379 条：线框 3 倍 + 15% 松手 + 0.456 夺权拐点 + 19.4dB 空间声学，11-30 20:06；@superfang119 连载第 1 篇 379 组 5 条反直觉真相 + 4 条硬前提，12-02 16:44；@superfang119 50 秒长镜头 MotionContext + Ref2VA 防烧：饱和度漂移 0.140→0.0374、人物保持率 0.83，12-03 20:30；@BRContentNews 转述 Curious Refuge Caleb Ward 五法：参考图 + Grayboxing + 摄影师式提示词 + 真实表演 + 颗粒收尾，12-04 05:51；@superfang119 Blender×H3 97 组：FL2VA 360° + Cycles 真光追去贴纸味 + 8 大火花 + 4 条排雷，12-04 09:00；5 帖正文与时间戳均经 fxtwitter API 逐条直读核验——3 篇 Article 全文已读；去重：4 条 superfang119 帖与库内 10-13 真人感五法条目不同帖不重复，3 篇 Article 与 12-01 拉片库 H3 条目不同主题；11-30 总纲与 12-02 第 1 篇同属 379 组数据集、角度不同，不重复计实验量；Blender 帖所称此前 Three.js 压测 497 组与 379 组口径不一致，已注明未核实；数字均为作者单人实测，未经第三方复核）；GitHub 4 个（jalaalrd/anti-ai-slop-writing 640★ 暂无 LICENSE：50+ 禁词 + 35+ 禁语 + 16 句首 + 10 结构模式，CMU 2025 + Wikipedia 特征 + Buffer 5200 万帖分析背书；misbahsy/anti-ai-slop 110★ MIT：改写 + 四道关卡验收（不可见字符/linter/第二 Agent/可选他模型复审），27 条 tells；distil-labs/distil-ai-slop-detector 97★ Apache-2.0：270M 微调模型浏览器本地检测，作者自报测试集准确率约 100%/量化版约 95% 未经第三方验证；EL4CTEO/blender-skills 4669★ MIT：28 套 Blender 5.x 工业脚本 Agent Skill，经 @superfang119 12-04 帖引入）；另刷新 25 个老条目 star（humanizer 71674→76723、Humanizer-zh 23433→24315、sepia 3913→4020、lieflat-less-ai-tone 8466→9575、lieflat-gongwen 2656→2811、shuorenhua 2725→2910、human-writing 4684→4848、AIWriteX 2301→2368、StealthHumanizer 228→246、humanize-text 3522→3469 微降、chinese-ai-humanizer 90→91、best-humanizer-handbook 364→360 微降、slopornot 59→62、woerndl/unsloppify 31→32、haidrrrry/humanize-ai-writing 27→30、Humanizer-zh-academic 30→33、SonicVale 653→662、OUBIGFA 989→1026、theclaymethod/unslop 1191→1294、mshumer/unslop 571→575、MohamedAbdallah-14/unslop 195→203、asavvin-pixel/unslop 89→94、humanize-text-skill 245→241 微降、quiron 67→69、FeedHive 112→115；badmuriss/unslop 23、wx5352/AI-Human 161、marian-kamenistak/linkedin-post-writing-skill 53 不变）；未收：设计/UI 类去味按 10-26/11-08/11-21 先例不收（Nutlope/hallmark 66,221★、heydamir/unslop 25,785★、erkamyaman/unslop-anything 2651★、felipebasurto/unslop-ui 1087★、AThevon/genjutsu 934★、Laith0003/ux-skill 116★、Logiaweb/limora-unslop 109★ 等）；代码 slop 检测（flamehaven01/AI-SLOP-Detector 127★、rsionnach/sloppylint 93★）非写作/视频去味不收；暂缓：SpeedAI-team/HumanizerAI 133★（商业 API 服务文档）、sanjaysah101/humanize-ai 65★（黑客松演示）、chengez/Adversarial-Paraphrasing 55★（论文实现）；14 组关键词×Latest＋5 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词组只翻首屏、Sora/Veo/Kling 各自单独加"去AI味/真实感"的组合未单独跑、"AI视频 电影感/handheld AI video"等英文变体未跑、@北衡 Gemini 4 帖未点开全文核查、视频类帖子口播未转录、覆盖至约 09:03（浏览器任务结束时间）
 - 2026-11-21（晚档）：新增 3 条——X 3 条（@ChatGptAstra 数字人美女去 AI 味三步法：Pinterest 找 5–10 张真人图语言化面部特征（统一性＋差异化）→ Grok Imagine 并行出几十张挑参考图 → 多角度≥5 种×多表情≥4 种×多场景生成保一致，19:47；@Aby_krm 记者型＋制片型 AI 拉群写稿：每周扫二十来个同行挑数据暴涨异常视频 ＋ 喂爆款开头与自己稿子摸透口吻 ＋ 拉群自己聊撞选题、同行意见喂进去按高手标准把初稿骂一遍，浏览器版"侧写型 AI""把初稿写一遍"均与 API 原文不符已纠正，作者 59 粉丝新号、效果未独立核实，19:41；@leppppp1 cover-palette-studio Article 全文已读：100 套配色（46 浅/54 深、WCAG 预计算）＋ 8 套版式明暗锁 ＋ 引擎 A（AI 只画无字主体、代码渲染 HEX 排版、1 秒出 4 套）＋ 引擎 B 去土味护栏（禁黑描边/硬黑投影/蓝紫发光大脑/磨砂玻璃弹窗、强制单一视觉隐喻）＋ 可直接抄的防翻车提示词模板原文，Jacobzhazha/cover-palette-studio MIT 0★ 当日新建库，浏览器版"# Role # Palette-First…"结构在 Article 全文未见已按原文纠正，16:25）；未收：@vintcessun unslop-ui（felipebasurto/unslop-ui 679★ MIT 当日 API 核验）属界面设计去味，按 10-26/11-08/11-21 早档先例不收；@TiagerBao 仅一条原则无步骤、@Aabbhhz Anthropic 快闪店观察感想无方法、@dashiAIxz 剪辑教程标题筛掉、"真人感"首屏多为晒图与模型对比均无去 AI 味步骤；4 帖正文与时间戳均经 fxtwitter API 逐条直读核验（16:25／19:41／19:47／20:06 北京；leppppp1 Article 全文已读）；14 组关键词×Latest＋作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:08，之后新帖不在本次范围
 
