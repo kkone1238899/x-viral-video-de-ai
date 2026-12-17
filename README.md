@@ -1478,8 +1478,68 @@
 
 **来源**：[makarkee/de-ai-writing](https://github.com/makarkee/de-ai-writing) · ⭐55 · 暂无 LICENSE · 更新于 2026-12-14（GitHub API 核验；README 已读；经 @lixingyao369 帖引入）
 
+### @Hugh96Mh AI 视频去塑料感 4 步硬标准：废片与定版同屏复盘（2026-12-17）
+
+**核心提炼**
+- 诊断：模型不缺清晰度，塑料感来自四处结构硬伤——主体悬空没落进真实空间和光源、纯文字盲抽导致跨镜换角和边缘发虚、局部改色硬压全屏滤镜把背景染脏、开头像默片屏保一开口是播音朗诵腔。作者把自己做废的几版与定版同屏逐帧复盘得出。
+- 第一步拆无根悬浮物：删主观夸词（极简高级、光影震撼、超清大片——模型听不懂，只会吐默认的悬浮塑料球），改写「实景空间尺度 + 物理介质互动 + 单一主光源方向」；主体要有落脚地面、会起涟漪的水、会透光的雾、说得出方向的主光。
+- 第二步锁跨镜主角与单一运镜：纯文字拆段盲抽切镜就换角（实测 3×5 秒分段第二镜主角变身，45 秒一镜到底全程锁死同一角色）；真人大角度侧转先拍 4 秒动态试镜角色卡（正侧脸+记号+原声锁同一参考）再拍长戏；单镜只给一种物理摄影机运动+浅景深，5 秒塞环绕+拉升+推近+甩镜必糊；导片前拉原尺寸验主体边缘，缩略图会蒙混撕裂糊边。
+- 第三步返工用反光联动定点救稿：甲方改特效颜色别全屏套滤镜（远景灯笼、皮肤全染脏），走视频编辑定点改，盯两条物理线索——无关远景不串色、邻近受光面（如湿瓦反光）必须同步变色；局限如实报：起手微动作易被吃、材质边界偶尔越界、原音轨会被重算需手动贴回。
+- 第四步声音与前 2 秒定生死：第 1 帧给强视觉抓手不黑场慢淡入（信息流静音播放）；视觉奇观挂在活人冲突/反转上；配音逐句核对音色一致、挑日常口语声线、铺平切镜环境底噪；诊断法：关画面纯听一遍，病根三秒现形。
+- 交付前 5 项终检：关声音看前 2 秒、查主体落脚点（倒影/阴影/气流互动）、跨镜拉大验记号与边缘、改色盯受光面、闭眼纯听一遍；文末两套骨架模板（五要素镜头骨架、保背景+联动反光句式）在配图内，未逐字复录。
+
+**适用场景**：AI 视频成片总被说「一眼塑料」的创作者与接商单团队，做废片复盘与交付终检。
+
+**怎么用它搞钱**：把 5 项终检做成交付前质检单卖给短视频团队/接单改稿——客户为「不廉价」付费，质检报告就是可视化交付物。
+
+**来源**：[@Hugh96Mh 原帖（Article 全文已读）](https://x.com/Hugh96Mh/status/2133438512196444349) · 2026-12-17 13:45 北京 · 约 331 浏览
+
+### @gb9886 漫剧锁脸改了 7 版，最后留下这 6 步（2026-12-17）
+
+**核心提炼**
+- 背景与限定：做 AI 漫剧时同一定妆图换一版脸就像换人，定妆从 v0 改到 v6 共 7 版；作者明说还没有成片、视频片段都是废片，这篇只讲已做成的锁脸一步——引用时别当成完整成片经验。
+- 目标先落到可逐项检查的特征：任何镜头都认得出是她 = 长直黑发、中分、无刘海、粗黑框智能眼镜、镜片透明，写成清单逐项核。
+- 6 步：1) 先做底图套件（四角度头像+全身转面图），以后所有生成都从这套出发；2) 一次只改一处，改图单写明每轮只动一项、其余全部保持不变；3) 漂了就回上一张通过图（或直接回底图）重来，绝不在漂掉的图上接着修；4) 每张新图与底图左右并排比过再存版；5) 出 3 张候选挑 1 张；6) 定版后不再动，旧版作废、不改原首帧（曾在锁定首帧上补画手环被裁定错误，重跑要用原首帧）。
+- 去 AI 味删三种假：太光滑（看不出笔触的 v0 直接弃用，后续按 2.5D 手绘质感）；发灰（肤色要求写成「比底图亮一档、透血色的瓷白、脸颊嘴唇带暖玫瑰色、不能发灰也不能发橙」这类可执行描述）；被照字面理解（镜片写 blank 本意无字，结果变两块白片、150 灵感值报废——生成前通读提示词，标出可能被照字面理解的词）。
+- 两条可抄提示词结构：改定妆图——「以上传定妆图为底图，只改一项：[项]，脸型/五官/发型/眼镜/服装/画风/背景/排版全部与底图一致」；视频首帧锁脸——锁定同一张脸与外貌特征、肤色暖调能见毛孔绒毛唇纹、保持眉眼间距/颧骨宽/下颌弧度不变、转脸镜框透视连续、避免跳切/变焦/过度磨皮/夸张表情/镜片反光遮眼/字幕水印。
+- 反馈改法：不做头部拼贴（比例崩）整帧重画；重跑不一定更好（75 灵感值重跑脸漂了，最后用第一次那条）；删身体大动作、写死机位不动脸不转向镜头；每张脸必须清楚、不糊、不只拍背影、脸不能太小。
+
+**适用场景**：AI 漫剧/短剧角色一致性卡在定妆与首帧阶段的团队。
+
+**怎么用它搞钱**：锁脸是漫剧接单的第一道验收关——把底图套件+一次一改+并排比对做成定妆交付流程，卖「角色资产包」而非单张图。
+
+**来源**：[@gb9886 原帖（Article 全文已读）](https://x.com/gb9886/status/2133392309274431523) · 2026-12-17 10:42 北京 · 约 90 浏览
+
+### @chsengni 公众号去 AI 味流水线：Skill 改稿 + 朱雀检测门（2026-12-17）
+
+**核心提炼**
+- 工具链：用 Muse/Antigravity 界面登录运营公众号（免密钥）；装去 AI 味 skill op7418/Humanizer-zh（本库已收），对句式标点要求极高可用 masterball-w/Master-humanizer-skill；装生图 MCP（qwen-image-2.1-turbo）做封面配图；规划选题、流量复盘、自我改进；接入朱雀 AI 检测、不合格重写；定时任务发布。
+- 检测门（作者个人体感，未核验）：发文前必须过朱雀检测，AI 率高于 20% 容易被限流，发布清单里把「AI 率 ≤20%」设为硬项，与去味 skill 组成改—测—重写闭环。
+- 发文规则里与去味直接相关的几条：长文至少 950 字开满 4 个广告位；一句话一段；遣词造句可有个人风格但要小学五年级能懂，引入概念必须解释；第一句与封面标题同级重要、第一段建立相关性；正文要有实操干货。
+- 发布前检查清单：标题覆盖人群、封面带人脸、正文 ≥950 字、首句首段有钩子、一句话一段、朱雀 AI 率 ≤20%、无二维码/微信号/外链/小程序、不乱接广告。
+
+**适用场景**：跑公众号流量主、需要把去 AI 味做成可重复流水线而非单篇手改的人。
+
+**怎么用它搞钱**：流量主模式下 AI 率门就是收入门——把「skill 改稿+朱雀复测+清单发布」打包成代运营 SOP，按账号收月费。
+
+**来源**：[@chsengni 原帖](https://x.com/chsengni/status/2133391131027067107) · 2026-12-17 10:37 北京 · 约 380 浏览
+
+### @tianmuyei 真人感不在毛孔雀斑，在关系：先代入再写词（2026-12-17）
+
+**核心提炼**
+- 实测观察：大佬提示词的秒级分镜、微表情、负面清单写得详细，确实能让视频质感提升一个档次，但仍「不对味」——细节堆砌解决质感，解决不了真人感。
+- 判断：做 AI 真人感视频不是在提示词里写她多完美、皮肤多拟人化，而是先身临其境代入关系场景——她托脸看的是谁、假装不高兴在等谁哄、当时氛围是什么样；感受有了词才能写好。
+- 一句定性：真人感跟毛孔雀斑有关系，但更多在关系上面——表情有来历，观众才相信她是活的；创作者自己都不信，观众不会信。（观点型帖子，无对照数据，按方法论收录）
+
+**适用场景**：AI 真人感/女友感短视频创作者，提示词已堆满细节仍假的时候先查关系设定。
+
+**怎么用它搞钱**：给角色先写「关系卡」（对谁、等什么、什么情绪）再写提示词，同一角色批量产出有来历的表情，账号人设更立得住、更易变现。
+
+**来源**：[@tianmuyei 原帖](https://x.com/tianmuyei/status/2133416721780281756) · 2026-12-17 12:19 北京 · 约 37 浏览
+
 ## 更新日志
 
+- 2026-12-17（午档）：新增 4 条——X 4 条（@Hugh96Mh AI 视频去塑料感 4 步硬标准+交付 5 项终检，Article 全文已读、骨架模板在配图未复录，12-17；@gb9886 漫剧锁脸 7 版留 6 步+删三种假，Article 全文已读、作者明说尚无成片，12-17；@chsengni 公众号去 AI 味流水线+朱雀 AI 率 ≤20% 检测门，20% 为作者个人体感未核验，12-17；@tianmuyei 真人感在关系不在毛孔雀斑、先代入再写词，观点型无对照数据，12-17；9 帖正文与时间戳均经 fxtwitter API 逐条直读核验，浏览器报告偏差已按原文纠正：Hugh96Mh 实为废片复盘 4 步而非光影/材质四分、gb9886 6 步与浏览器转述不符以原文为准、Lisitybop 原帖只有第 1 刀）；未收：@iskunzhenbai/@reel_vecina 同题 DeepSeek dsh-prose-standard 个人化玩法与早档 @bei351009016 条目重复，@Web3_XiaoHu98 介绍 Humanizer-zh 与库内老条目重复，@Lisitybop「砍 4 刀」原帖仅见第 1 刀、余 3 刀未核验不硬收，@prompt_xiaochao 单条通用改写提示词过薄；多组中英文关键词×Latest 人工按时间筛（未用 since 算子），登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：「AI味」「去AI味 提示词」「humanizer」「de-AI」四组未翻到 09:00 边界、「真人感 AI视频」组滚动跳跃中间可能漏帖，覆盖北京时间 09:00–约 15:00
 - 2026-12-17（早档）：新增 27 条——X 17 条（@waterkk0720 AI 味 11 形态+de-ai-writing 四维，12-12；@koffuxu 朱雀 10 万 Token 横评三 Skill、假风格样本才是变量，12-08；@clark_tuning 19 句油腻口癖双层 Prompt+token 1.8–3.2 倍实测，12-12；@trend033 中文去味 26 项目六类选型图+同稿盲测法，12-16；@PandaTalk8 freee QA 规则写进 CLAUDE.md 三步，12-14；@bei351009016 DeepSeek 官方 dsh-prose-standard 借做个人 Skill，12-17；@Future2030728 去味+文风四技能组合，12-16；@lixingyao369 自认克制稿扫出 4 处，12-14；@hchuao humanizer-multilingual 治直译腔，12-16；@noahcracknelll 个人风格 .md 五步，12-16；@0xcloudvex Grok Build 禁词表，12-17；@Vannok1 humanizer 200 词求职信只改 6 处，12-13；@superfang119 H3 169 篇避坑全书治蜡像脸假口型，12-15；@loi_jinli 活人感瑕疵替换法+15 仓库清单，12-15；@PromptLabCN AI UGC 四阶段零盗脸锚点锁脸，12-14；@seanxyue AI 视频像真拍七条，12-16；@Aaron_Lallaa three.js 布局锁机位 AI MV $11.58–$26.20/支，12-13；22 帖经 fxtwitter API 逐条直读核验、Article 全文已读，浏览器报告偏差已按原文纠正：PandaTalk8「先给结论」等四条原文未见、koffuxu 结论非「改写幅度与信息增量」、PromptLabCN 阶段 2/4 实为文本重建零盗脸与对齐竞品节奏、seanxyue 实为七条）；GitHub 10 个（zenstory-ai/oh-story-claudecode 9480★ MIT、AIScientists-Dev/academic-humanizer 7682★、conorbronsdon/avoid-ai-writing 6767★ MIT、Raymondhou0917/speak-human-tw 1278★ MIT、LifelongLazyLearner/qu-ai-wei 1131★ MIT、seyedehsanhadi/sloptrim 453★ Apache-2.0、NulightJens/humanizer-stack 418★、Aboudjem/humanizer-skill 346★ MIT、mahaonanStart/novel-anti-ai-polish 61★ 非商用、makarkee/de-ai-writing 55★ 暂无 LICENSE；README 均已读，star 与更新时间当日 API 核验；文档关键词 humanize ai video 最高 3★、de-ai prompt 仅 OUBIGFA 已入库，补充词 unslop/humanizer skill/anti ai slop/去AI味 命中）；另刷新老条目 star（blader/humanizer→81492、Humanizer-zh→25087、lieflat-less-ai-tone→10909、EL4CTEO/blender-skills→6552、human-writing→5001、sepia→4104、shuorenhua→3103、lieflat-gongwen→3030、AIWriteX→2449、theclaymethod/unslop→1363、OUBIGFA→1057 等，来源行已更新）；未收：@Lam_Xcom 7 提示词与 @zhouluobo 10 指令清单在图卡/串内、原文文本读不到未核验不硬收，@chuhaiaaa 二手整理并入 @loi_jinli 条目，@zaihexx 完整提示词在外链群、帖内结构过薄记信号，@unity25803 介绍 novel-anti-ai-polish 与 GitHub 条目合并；设计/UI 类去味按先例不收（heydamir/unslop 30939★、erkamyaman/unslop-anything 4164★、Nutlope/hallmark 70850★ 等）；hylarucoder/ai-flavor-remover 1224★ 因 2025-04 后未推送过滤；20 组中英文关键词×Latest+since:2026-12-04，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：去AI味/AI味/真人感 AI视频/AI slop writing 四组未翻到 12-04 边界，12-04~12-12 低互动方法帖可能漏检，覆盖至约 12-17 09:00
 - 2026-12-04（早档）：新增 9 条——X 5 条（@superfang119 Three.js×H3 总纲 56 组/379 条：线框 3 倍 + 15% 松手 + 0.456 夺权拐点 + 19.4dB 空间声学，11-30 20:06；@superfang119 连载第 1 篇 379 组 5 条反直觉真相 + 4 条硬前提，12-02 16:44；@superfang119 50 秒长镜头 MotionContext + Ref2VA 防烧：饱和度漂移 0.140→0.0374、人物保持率 0.83，12-03 20:30；@BRContentNews 转述 Curious Refuge Caleb Ward 五法：参考图 + Grayboxing + 摄影师式提示词 + 真实表演 + 颗粒收尾，12-04 05:51；@superfang119 Blender×H3 97 组：FL2VA 360° + Cycles 真光追去贴纸味 + 8 大火花 + 4 条排雷，12-04 09:00；5 帖正文与时间戳均经 fxtwitter API 逐条直读核验——3 篇 Article 全文已读；去重：4 条 superfang119 帖与库内 10-13 真人感五法条目不同帖不重复，3 篇 Article 与 12-01 拉片库 H3 条目不同主题；11-30 总纲与 12-02 第 1 篇同属 379 组数据集、角度不同，不重复计实验量；Blender 帖所称此前 Three.js 压测 497 组与 379 组口径不一致，已注明未核实；数字均为作者单人实测，未经第三方复核）；GitHub 4 个（jalaalrd/anti-ai-slop-writing 640★ 暂无 LICENSE：50+ 禁词 + 35+ 禁语 + 16 句首 + 10 结构模式，CMU 2025 + Wikipedia 特征 + Buffer 5200 万帖分析背书；misbahsy/anti-ai-slop 110★ MIT：改写 + 四道关卡验收（不可见字符/linter/第二 Agent/可选他模型复审），27 条 tells；distil-labs/distil-ai-slop-detector 97★ Apache-2.0：270M 微调模型浏览器本地检测，作者自报测试集准确率约 100%/量化版约 95% 未经第三方验证；EL4CTEO/blender-skills 4669★ MIT：28 套 Blender 5.x 工业脚本 Agent Skill，经 @superfang119 12-04 帖引入）；另刷新 25 个老条目 star（humanizer 71674→76723、Humanizer-zh 23433→24315、sepia 3913→4020、lieflat-less-ai-tone 8466→9575、lieflat-gongwen 2656→2811、shuorenhua 2725→2910、human-writing 4684→4848、AIWriteX 2301→2368、StealthHumanizer 228→246、humanize-text 3522→3469 微降、chinese-ai-humanizer 90→91、best-humanizer-handbook 364→360 微降、slopornot 59→62、woerndl/unsloppify 31→32、haidrrrry/humanize-ai-writing 27→30、Humanizer-zh-academic 30→33、SonicVale 653→662、OUBIGFA 989→1026、theclaymethod/unslop 1191→1294、mshumer/unslop 571→575、MohamedAbdallah-14/unslop 195→203、asavvin-pixel/unslop 89→94、humanize-text-skill 245→241 微降、quiron 67→69、FeedHive 112→115；badmuriss/unslop 23、wx5352/AI-Human 161、marian-kamenistak/linkedin-post-writing-skill 53 不变）；未收：设计/UI 类去味按 10-26/11-08/11-21 先例不收（Nutlope/hallmark 66,221★、heydamir/unslop 25,785★、erkamyaman/unslop-anything 2651★、felipebasurto/unslop-ui 1087★、AThevon/genjutsu 934★、Laith0003/ux-skill 116★、Logiaweb/limora-unslop 109★ 等）；代码 slop 检测（flamehaven01/AI-SLOP-Detector 127★、rsionnach/sloppylint 93★）非写作/视频去味不收；暂缓：SpeedAI-team/HumanizerAI 133★（商业 API 服务文档）、sanjaysah101/humanize-ai 65★（黑客松演示）、chengez/Adversarial-Paraphrasing 55★（论文实现）；14 组关键词×Latest＋5 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：关键词组只翻首屏、Sora/Veo/Kling 各自单独加"去AI味/真实感"的组合未单独跑、"AI视频 电影感/handheld AI video"等英文变体未跑、@北衡 Gemini 4 帖未点开全文核查、视频类帖子口播未转录、覆盖至约 09:03（浏览器任务结束时间）
 - 2026-11-21（晚档）：新增 3 条——X 3 条（@ChatGptAstra 数字人美女去 AI 味三步法：Pinterest 找 5–10 张真人图语言化面部特征（统一性＋差异化）→ Grok Imagine 并行出几十张挑参考图 → 多角度≥5 种×多表情≥4 种×多场景生成保一致，19:47；@Aby_krm 记者型＋制片型 AI 拉群写稿：每周扫二十来个同行挑数据暴涨异常视频 ＋ 喂爆款开头与自己稿子摸透口吻 ＋ 拉群自己聊撞选题、同行意见喂进去按高手标准把初稿骂一遍，浏览器版"侧写型 AI""把初稿写一遍"均与 API 原文不符已纠正，作者 59 粉丝新号、效果未独立核实，19:41；@leppppp1 cover-palette-studio Article 全文已读：100 套配色（46 浅/54 深、WCAG 预计算）＋ 8 套版式明暗锁 ＋ 引擎 A（AI 只画无字主体、代码渲染 HEX 排版、1 秒出 4 套）＋ 引擎 B 去土味护栏（禁黑描边/硬黑投影/蓝紫发光大脑/磨砂玻璃弹窗、强制单一视觉隐喻）＋ 可直接抄的防翻车提示词模板原文，Jacobzhazha/cover-palette-studio MIT 0★ 当日新建库，浏览器版"# Role # Palette-First…"结构在 Article 全文未见已按原文纠正，16:25）；未收：@vintcessun unslop-ui（felipebasurto/unslop-ui 679★ MIT 当日 API 核验）属界面设计去味，按 10-26/11-08/11-21 早档先例不收；@TiagerBao 仅一条原则无步骤、@Aabbhhz Anthropic 快闪店观察感想无方法、@dashiAIxz 剪辑教程标题筛掉、"真人感"首屏多为晒图与模型对比均无去 AI 味步骤；4 帖正文与时间戳均经 fxtwitter API 逐条直读核验（16:25／19:41／19:47／20:06 北京；leppppp1 Article 全文已读）；14 组关键词×Latest＋作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:08，之后新帖不在本次范围
