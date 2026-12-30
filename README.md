@@ -6,7 +6,7 @@
 > 
 > Each entry answers two questions: what problem it solves (and who it's for), and how to make money with it.
 > 
-> Star counts verified via GitHub API on 2026-12-17. Continuously updated.
+> Star counts verified via GitHub API on 2026-12-30. Continuously updated.
 
 ## 条目
 
@@ -617,7 +617,7 @@
 
 **怎么用它搞钱**：公文 / 文档代写——"统计标准 + 清单验收"当交付证据，按篇或按套收费；给企事业单位搭"风格量化 + 自检"写作 skill，收搭建费。
 
-**来源**：[larashero3-dotcom/lieflat-gongwen](https://github.com/larashero3-dotcom/lieflat-gongwen) · ⭐3030 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 介绍：[@Rk1ngggg（2026-11-08）](https://x.com/Rk1ngggg/status/2119303603945123880) · 同作者后续 4 条回复仅浏览器侧读取
+**来源**：[larashero3-dotcom/lieflat-gongwen](https://github.com/larashero3-dotcom/lieflat-gongwen) · ⭐3252 · 暂无 LICENSE（API 未识别） · 更新于 2026-12-04（star 与更新时间均经 API 核验） · X 介绍：[@Rk1ngggg（2026-11-08）](https://x.com/Rk1ngggg/status/2119303603945123880) · 同作者后续 4 条回复仅浏览器侧读取
 
 ### @alex_dezhou 先对齐再改的三段工作流（不要一上来就让模型直接改）
 
@@ -1661,7 +1661,175 @@
 
 **来源**：[@Baizhou_AI 原帖（全文已读）](https://x.com/Baizhou_AI/status/2133550609207103804) · 2026-12-17 21:11 北京 · 约 40 浏览
 
+### 真人感人物视频五规矩：锁人、单动作、写瑕疵、手机成像病、负面清单（@Jinchuanshuo + @Xuyus28，2026-12-30）
+
+**核心提炼**
+- 配方本体是 lonely-dance-lab/muse-real-person-skill（210★，MIT，2026-12-26 推送，API 核验；两帖所称 158 星/85 星已过期），附 90 条现成提示词（自拍 Vlog、男友视角等场景）；仓库自述配方为锁人、单一核心动态、皮肤瑕疵、单一光源、眼神弧线、手机成像瑕疵、负面清单。
+- 五条核心规矩（@Jinchuanshuo 版）：先锁人再动，人物一致性不崩；写皮肤瑕疵、不写完美皮肤；一条视频只做一个主要动作、不贪多；主动加手机成像瑕疵（手持晃动、曝光不稳、镜头畸变）；负面清单单独成段，塑料感、磨皮脸直接禁掉。
+- 反着写的逻辑：真人感不是把画面做更精致，而是把真手机拍摄的毛病写回去——过度精致本身就是 AI 信号。
+- 上手纪律：先拿一条 10 秒的试，动作越少越稳，别一上来贪大场面；把仓库链接交给 Agent 学习后按规矩写提示词（安装动作自行核对仓库说明）。
+- 注意：@Xuyus28 帖内仓库链接写成 lonely-dance/muse-real-person-skill，经 API 核验该地址 404，正确全名是 lonely-dance-lab/muse-real-person-skill。
+
+**适用场景**：用 Muse 做真人感人物视频、数字人出镜、UGC 风格短片的人。
+
+**怎么用它搞钱**：真人感 UGC 素材代做——五规矩写成默认提示词段，批量出「像真手机拍的」带货/种草素材，省真人拍摄成本。
+
+**来源**：[@Jinchuanshuo 原帖](https://x.com/Jinchuanshuo/status/2138065529659445671)（2026-12-30 08:12 北京）+ [@Xuyus28 原帖](https://x.com/Xuyus28/status/2138070311287542166)（2026-12-30 08:31 北京），两帖合并计 1 条；[lonely-dance-lab/muse-real-person-skill](https://github.com/lonely-dance-lab/muse-real-person-skill) · ⭐210 · MIT · 更新于 2026-12-26（API 核验）
+
+### 海外带货 UGC 真人感四不修：瑕疵、乱发、褶皱、杂物都保留（@Juzi6869，2026-12-30）
+
+**核心提炼**
+- 项目 Frio99/muse-ugc-skills（218★，MIT，API 核验；本库未收，剪辑库已有同仓条目，本条只取真人感角度）：2 个 Skills、4 套提示词、7 步出片，把海外短视频带货流程搬进 Agent。
+- 真人感四不修：脸上的瑕疵别修、凌乱的头发别整理、衣服褶皱别抹平、家里的杂物保留——过度美颜和生硬广告腔是 AI 味来源，随手拍的粗糙感才是 UGC 的可信度。
+- 流程要点：人物参考图反推摄影提示词生成定妆照、后续镜头全以它为参考；「Yapper」话痨式口播（一边拆包装一边碎碎念）；按台词分镜生成首帧、批量生成（作者实测一个账号可同时跑 6 段，作者自述）；抽帧与人物原图/产品图拼图审片查换脸与包装变形，修改意见记成后续审片规则；接开源剪辑工具 Hypit 做特写切点与字幕弹出。
+- 边界：不虚构产品功效和使用体验，真实卖点先问清再写脚本。
+
+**适用场景**：TikTok 带货、跨境电商、海外 App 推广的 UGC 素材生产。
+
+**怎么用它搞钱**：海外 UGC 素材包代做——四不修写进提示词模板，按产品出多版真人感素材投流测品，卖的是省下的海外真人拍摄费。
+
+**来源**：[@Juzi6869 原帖](https://x.com/Juzi6869/status/2138054205277360415)（2026-12-30 07:27 北京）；[Frio99/muse-ugc-skills](https://github.com/Frio99/muse-ugc-skills) · ⭐218 · MIT · 更新于 2026-12-05（API 核验）
+
+### 比 AI 味更糟的是 AI 替你编观点：先采访、缺立场留坑、终稿教它学（@RaizenAGI，2026-12-30）
+
+**核心提炼**
+- 问题升级：去 AI 味只改辞藻；更伤人的是只给选题、AI 就脑补一堆「正确但空洞」的暴论，发出去不是你想说的话。判断权不收回，文风再像人也是假的。
+- 招一先采访再动笔：让 AI 当记者追问真实数字、具体日期、关键转折、你的反对意见，存成素材文档，严禁顺着简介自己猜。
+- 招二缺立场就留坑：需要本人表态处只许打占位符 [MY TAKE]，引文逐字核对；占位符没填完不算定稿、不让发。
+- 招三拿终稿教它学：把 AI 初稿与真正发出的终稿对比，让它列出你改了什么；只有你点头确认的习惯才准写进长期写作规则。
+- 出处项目 sergebulaev/linkedin-skills（9,408★，API 核验；帖称 9,153 星、一天涨 910 星为作者说法），挂名领英写作，三招可迁移到 X 长推、公众号、工作复盘；帖内附可直接用的三步提示词原文。
+
+**适用场景**：用 AI 写观点型内容（长推、公众号、复盘）的创作者与代运营。
+
+**怎么用它搞钱**：代写服务加「采访+留坑」环节——卖点从「写得像人」升级为「观点是你本人的」，客单价与续约率都更稳。
+
+**来源**：[@RaizenAGI 原帖](https://x.com/RaizenAGI/status/2138062513472250353)（2026-12-30 08:00 北京）；[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) · ⭐9408 · 更新于 2026-12-30（API 核验）
+
+### 土豆姐姐 Skill 蒸馏六件：目标复述、反向采访、实证、验收、原则、去味（@hchunchun4，2026-12-30）
+
+**核心提炼**
+- 项目 DeaglePC/poteto-distilled（60★，许可证未识别，API 核验），蒸馏自 Lauren Tan（@poteto）的提示与写作方法；帖子提炼出六件可迁移动作。
+- 目标复述：让 AI 先复述需求确认听懂，而不是自信地理解错；反向采访：别急着要答案，先让它反问把模糊需求挖出来。
+- 实证研究：重要结论拿证据验证，不听 AI 讲得头头是道；项目目标：把最终目标和验收标准告诉 AI，不让它只顾眼前任务。
+- 设计原则：给 AI 一套长期有效的判断标准；去 AI 味：少套路化表达、多真实人话。
+- 帖子洞察：这套技能反复在做的是让 AI 搞清楚你到底想要什么——需求没想清就怪 AI 不聪明，是顺序错了。
+
+**适用场景**：用 Agent 写稿/做内容、常觉得「AI 理解能力不行」的人。
+
+**怎么用它搞钱**：把目标复述+反向采访做成接单前需求确认 SOP——返工率降下来，代做毛利直接变厚。
+
+**来源**：[@hchunchun4 原帖](https://x.com/hchunchun4/status/2137971715968045488)（2026-12-30 01:59 北京）；[DeaglePC/poteto-distilled](https://github.com/DeaglePC/poteto-distilled) · ⭐60 · 许可证未识别 · 更新于 2026-12-29（API 核验）
+
+### Ziranxie 自然写：逐段改写 + 数字单位复核、校验失败保留原文（@SyberG3，2026-12-23）
+
+**核心提炼**
+- 形态：Cunwo/ziranxie（2★，MIT，API 核验；star 很低，按方法价值收录并注明），Web app、npx CLI、MCP server、Claude Code skill 全开源，面向小说/公众号/论文中文稿。
+- 核心机制：用自有模型逐段改写去 AI 味，改完逐个复核数字与单位；校验失败就保留原文——宁可不改，不许改错数。
+- 这条「失败回退原文」是与多数 humanizer 的分水岭：改写质量不稳时，保真优先于去味。
+- 仓库描述称用户实测朱雀显示人工特征，属作者/用户说法，未独立核验，不作效果承诺。
+
+**适用场景**：中文长稿批量去味、且数字/单位错不起的内容团队。
+
+**怎么用它搞钱**：把逐段改写+数字复核+失败回退做成改稿管线的质检层，按篇卖「改完数字不乱」的确定性。
+
+**来源**：[@SyberG3 原帖](https://x.com/SyberG3/status/2135666974730461195)（2026-12-23 17:21 北京）；[Cunwo/ziranxie](https://github.com/Cunwo/ziranxie) · ⭐2 · MIT · 更新于 2026-12-23（API 核验）
+
+### 朱雀转绿三步实测：Skill 自检量化范本 + Gemini 顺口语 + 人工补细节（@web3xiaoyua，2026-12-25）
+
+**核心提炼**
+- 三步组合：1) 网文 Skill 先跑去 AI 味与腔调自检，下载小说范本量化分析、提取数值；2) Gemini 按口语手感顺节奏、揪笔误（多打的字、标点）；3) 人工过一遍，补接地气的吐槽和算账细节。
+- 作者自述结果：改前人工特征 0%，改后人工特征 52.16% / AI 特征 8.65%，判定「人工创作特征显著」——单一样本、作者自述，未独立核验，评论区有质疑，不作保证。
+- 可迁移点不在工具名，在顺序：先量化范本定标尺，再模型顺节奏，最后人工补只有真人会写的细节（吐槽、算账）；第三步是前两步替代不了的。
+
+**适用场景**：AI 网文/长篇连载作者、公众号长稿去味。
+
+**怎么用它搞钱**：网文代写/润色按章收费时，把三步做成标准流程并附检测图交付，卖可验证的交付物而非口头承诺。
+
+**来源**：[@web3xiaoyua 原帖](https://x.com/web3xiaoyua/status/2136306802862297263)（2026-12-25 11:43 北京，单一样本实测、作者自述）
+
+### farrashaykar/not-just-x（全媒介 anti-slop：检测给理由、改写守事实、三语分离）
+
+**核心提炼**
+- 解决什么问题：多数 humanizer 是黑盒百分比。这个 skill 四个工位分开：Detect 逐句标弱句并给理由与 0–100 分、每分可追溯到规则与句子；Transform 改写保好句子、笑点、落款、段落与语域；Guard 改前改后对照数字/单位/日期/人名/引文/链接/引用/限定词，缺事实打 `[fill in: ...]` 坑不许编；Match 用 2–3 篇样本建声音档案，英/印尼/中文（beta）分开处理不互译。
+- 覆盖面：11 个领域、39 个子媒介（内容/产品/职业/学术/代码等），每请求先读通用契约+语言文件+七项硬化检查再路由到对应媒介文件；零依赖、Node≥20，也有无 Node 的复制粘贴版。
+- 评测诚实度（作者自报）：257 个单元/规则测试、61 个行为用例、24 个留出任务同行对比中英文均未夺冠（平均名次 4.3/7，纯提示词 4.2 略 ahead），事实保留率 99–100%；检测器指标明确标注只是次要度量、非作者身份证明。
+- 什么时候用 / 常见坑：仓库 2026-12-28 才创建、两天 660★，热度新、长期维护未验证；中文仅 beta（行为用例只 3 个），中文稿别当主力。
+
+**适用场景**：英文/印尼文内容出海、要可审计改写报告的团队；中文可作对照参考。
+
+**怎么用它搞钱**：英文润色服务交付「逐句问题清单+事实对照表」，比纯改写多一层证据，单价更高。
+
+**来源**：[farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) · ⭐660 · MIT · 更新于 2026-12-29（API 核验）
+
+### jordan-gibbs/prosode（个人文风 LoRA：纯用户样本训小模型，终稿不经聊天模型改写）
+
+**核心提炼**
+- 解决什么问题：规则型去味改不出「你本人」。Prosode 用 20–200 篇单一格式的本人样本，在 pre-RLHF 基座 Qwen3.5-9B-Base 上训纯用户 LoRA（零通用语气稀释），另自动蒸馏一份 Voice Playbook（结构、要点准备规则、原句范例、自定义规则）跨重训保留。
+- 核心用法：样本先过 cleanroom 过滤（签名、引用串、CTA、AI 粘贴、坏媒体引用剔除）；事实拆成 5–14 词的碎要点喂入（另加 30% 打乱顺序视图防过拟合顺序）；推理采样 K=6 候选，用 NLI+锚点/极性检查打分；修改走原子补丁/删句/定向重摇，不让 RLHF 聊天模型重写终稿。
+- 作者自报数据（未独立核验）：H200 盲测真实感 5.95→6.81、slop 特征 0.40→0.10、锚点召回 99.3%；8GB 显存可本地跑（llama.cpp GGUF），也有托管版与 MCP 入口；「过 Pangram 4.1」为项目说法。
+- 什么时候用 / 常见坑：样本量与格式纯度决定上限，格式混杂（X 回复混长文）会串味；需要 GPU 或托管服务，成本高于纯提示词 skill。
+
+**适用场景**：高产创作者/创始人 IP、要把本人文风规模化复刻的代运营。
+
+**怎么用它搞钱**：给创始人/博主做「文风克隆」搭建服务（样本清洗+LoRA+Playbook），按号收搭建费+月维护费。
+
+**来源**：[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode) · ⭐141 · MIT · 更新于 2026-12-22（API 核验）
+
+### liranmao/awesome-de-ai-writing（按文体选工具的选型表，含「避开什么」）
+
+**核心提炼**
+- 解决什么问题：去味工具几百个，不知道自己文体该用哪个。这份清单先给实用选型表：英文论文/基金、中文理工论文、中文人文论文、博客/通讯/社交、小说叙事、「预防而非修复」等场景各给 Use 与 Avoid 两栏。
+- 选型逻辑可抄：中文人文引用多用说人话（不动引文与参考文献）、要更全用 Humanizer-zh，再叠 writing-dna-skill 保本人声音；英文论文用 academic-humanizer（保数字引用、动词与证据强度匹配）；明确避开检测规避工具与会丢不利结果的 anti-defensive 类。
+- 结构：机制表+用途表双索引，README 由脚本从 data/ 生成（勿手改）；CC0 1.0，链接项目各自许可证。
+
+**适用场景**：给团队定去味工具选型、接不同文体改稿单前查表。
+
+**怎么用它搞钱**：把选型表做成改稿服务的报价前置——按文体配工具链，显得专业且减少返工。
+
+**来源**：[liranmao/awesome-de-ai-writing](https://github.com/liranmao/awesome-de-ai-writing) · ⭐135 · CC0 1.0（README 声明） · 更新于 2026-12-28（API 核验）
+
+### zhuyansen/awesome-humanizer-skills（348 仓安全分级 + 41 个实跑横评）
+
+**核心提炼**
+- 解决什么问题：humanizer skill 太多且来路不明。这份清单收 348 个仓库、逐个读过并做安全分级（AgentSkillsHub 数据，每 8 小时刷新），按类型分写作 humanizer、slop 检测、中文、代码清理、UI 品味、风格规则。
+- 实跑横评（作者自报）：41 个端到端跑过、36 个出结果；英文推荐 sloptrim（可读性 4.5/5、事实全保），中文推荐 academic-humanizer-zh（4/5、事实全保，称 Humanizer-zh 得 3 分且漏改「不是……而是……」收尾），只检测不改写推荐 Aboudjem/humanizer-skill（本库已收）；并列出 Skip 名单及原因。
+- 什么时候用 / 常见坑：横评是单一样本稿的作者评测，结论当选型线索不当定论；清单含代码/UI 类，视频/文案只看写作与中文两节。
+
+**适用场景**：装新 humanizer 前查安全分级与横评、给团队做工具短名单。
+
+**怎么用它搞钱**：代运营工具选型咨询——用横评+安全分级给客户一份「装哪个、不装哪个」的清单，收咨询费。
+
+**来源**：[zhuyansen/awesome-humanizer-skills](https://github.com/zhuyansen/awesome-humanizer-skills) · ⭐33 · 许可证未识别 · 更新于 2026-12-29（API 核验）
+
+### gencharitaci/humanize-skills（20 语言 × 10 模式 × 7 语气，纯提示词双遍改）
+
+**核心提炼**
+- 解决什么问题：多语言内容各用一套去味规则维护不起。它把 Wikipedia《Signs of AI writing》特征+话语层特征做成纯 Markdown skill，20 种语言各有自己的模式目录与语域表（不是英文词表翻译版），10 个用途模式（通用/学术/医疗/法律/商业/简历/UX/创意/社交/技术）叠在同一核心规则上。
+- 核心用法：两遍改——表层遍（词汇、句节奏、格式、聊天机器人残留）+ 结构遍（明说道德、单线工整弧线、情绪只命名不呈现、模糊指代、跨篇形状趋同六项话语审计）；无扫描脚本、无运行时依赖，30+ Agent 可装。
+- 什么时候用 / 常见坑：2026-09-17 后未推送，维护节奏存疑；纯提示词无量化评分，改没改干净靠人眼。
+
+**适用场景**：多语言出海内容团队、一套规则覆盖多语种 listing/博客。
+
+**怎么用它搞钱**：多语种润色打包卖——一套 skill 覆盖 20 语言，按语种数报价。
+
+**来源**：[gencharitaci/humanize-skills](https://github.com/gencharitaci/humanize-skills) · ⭐63 · 许可证未识别 · 更新于 2026-09-17（API 核验）
+
+### anhnx000/viet-nhu-nguoi（越南语 humanizer + 167 题基准，保称呼与数字）
+
+**核心提炼**
+- 解决什么问题：越南语 AI 稿称呼错位、套话重。这个 skill 专改越南语 AI 腔：删套话、按角色定称呼（xưng hô）、数字原样保留，明说不用检测器 tricks。
+- 基准意识：附 Vietnamese Humanizer Benchmark（README 称现 167 题，仓库描述称 76 例，口径不一以 README 为准），在 Opus/Sonnet/Haiku 上跑过并公开结果——小语种工具里少见的自带评测。
+- 核心用法：Claude Code/Codex/Cursor/Gemini CLI/OpenCode 内一句话让 Agent 安装，或 plugin/git/npx 三种装法；MIT，复制须保留署名链接。
+
+**适用场景**：越南市场出海内容、跨境卖家越南语 listing/客服文案。
+
+**怎么用它搞钱**：越南语内容本地化润色按篇收费，小语种供给少、议价空间大。
+
+**来源**：[anhnx000/viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) · ⭐151 · MIT · 更新于 2026-12-29（API 核验）
+
 ## 更新日志
+
+- 2026-12-30（早档）：新增 12 条——X 6 条（@Jinchuanshuo+@Xuyus28 真人感人物视频五规矩合并 1 条，lonely-dance-lab/muse-real-person-skill 210★ MIT、@Xuyus28 链接少 -lab 经 API 核验 404 已纠正；@Juzi6869 海外带货 UGC 真人感四不修，Frio99/muse-ugc-skills 218★ MIT，剪辑库已有同仓、本条只取真人感角度；@RaizenAGI 先采访/缺立场留 [MY TAKE]/终稿教它学，sergebulaev/linkedin-skills 9,408★；@hchunchun4 土豆姐姐 Skill 蒸馏六件，DeaglePC/poteto-distilled 60★ 许可证未识别；@SyberG3 Ziranxie 逐段改写+数字复核失败回退，Cunwo/ziranxie 2★ MIT 按方法收录；@web3xiaoyua 朱雀转绿三步单一样本实测、作者自述 52.16%/8.65% 未独立核验）；GitHub 6 个（farrashaykar/not-just-x 660★ MIT 全媒介 anti-slop、仓库新建两天热度未验证；jordan-gibbs/prosode 141★ MIT 个人文风 LoRA；liranmao/awesome-de-ai-writing 135★ CC0 按文体选型表；zhuyansen/awesome-humanizer-skills 33★ 348 仓安全分级+41 实跑横评；gencharitaci/humanize-skills 63★ 20 语言纯提示词、9 月后未推送；anhnx000/viet-nhu-nguoi 151★ MIT 越南语 humanizer+基准）；另刷新 lieflat-gongwen star 3030→3252（@0xGky 同仓再推、库内已有不重复计）；去重/排除：@Fy6275 muse-video-replica 已在拉片库跨库不收、crabin/paper-humanizer-skill 164★ 无 LICENSE 且 3 月后未推送、Text2Go/ai-humanizer-mcp-server 2024 年停更、humanpen 对比页属 SEO 内容；9 帖正文与时间戳均经 fxtwitter API 逐条直读核验（12-23 17:21 至 12-30 08:32 北京）；覆盖如实注明：宽词组与多数关键词组未翻过 12-17 21:00 截止点、数字人真人感/口播稿 AI 味未单独成组，12-18 至 12-26 可能漏帖待午/晚档补，评论区仅看打开帖可见回复；登录态正常、全程只读无互动、未遇真人验证
 
 - 2026-12-17（晚档）：新增 8 条——X 8 条（@Lucy_love_AI 去 AI 感提示词四件套：设备痕迹+皮肤瑕疵+环境杂物+负向词，清单在评论区串浏览器侧读取、未逐条 API 复核，15:04；@GaryLee1314 定妆照锁人物+10 秒拆分镜+过渡衔接长视频不变脸，Article 全文已读、1 分 28 秒成品为作者自述，16:03；@suversal 562 条历史推文数据体检反推个人风格手册，Article 全文已读，17:17；@kanamilinda 白膜校正动作外观动作解耦，Article 全文已读，19:22；@zhaozhaozhao914 反推爆款量硬数+10% 网格锁位+双模板，19:41；@gkxspace 真人感五写关滤镜乱背景手机毛病小失误禁音乐，19:51；@meng_shengyu HiggsQi Essay Humanizer 微调模型路线+事实硬门，朱雀 20 篇全判人写为转述测试，21:00；@Baizhou_AI 夜景冷暖撞色+实景光源+每 2 秒物理切片，21:11；16 帖正文与时间戳均经 fxtwitter API 逐条直读核验，三篇 Article 全文已读，浏览器报告偏差已按原文纠正：@vincent_ddup 实为代码流 vs 视频模型抽卡论、非锁结构工作流，@gkxspace 实为五写非五条、@meng_shengyu 含事实硬门与检测口径分清、@Baizhou_AI 三写构成以原文为准）；未收：@xuou91921763 插件清单与库内 @loi_jinli 15 仓库清单重复，@EeAkkzdtv 去 AI 味模式为通用禁词提示词过薄，@vincent_ddup 代码驱动 Blender 双轨融合属流水线/导演类目记信号，@balance0014 闲鱼 15 个去味 Skill 打包 9.9 元 1036 人想要为市场信号无方法本身，@ZeroLin677 单条通用流程无 skill 内容，@lesbellachen 方法在配图与旧帖正文不足；14 组关键词×Latest+since 边界，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：de-AI/AI slop 英文噪声只看前 2 屏、真人感 AI视频/AI短剧 真人/去塑料感/humanizer 只看首屏至约 2–5 小时前、去AI味下翻至约 3 小时前、LamMind「去掉AI味的这4个技巧」未能取得原帖链接可能漏帖，覆盖北京时间 15:00–22:09
 - 2026-12-17（午档）：新增 4 条——X 4 条（@Hugh96Mh AI 视频去塑料感 4 步硬标准+交付 5 项终检，Article 全文已读、骨架模板在配图未复录，12-17；@gb9886 漫剧锁脸 7 版留 6 步+删三种假，Article 全文已读、作者明说尚无成片，12-17；@chsengni 公众号去 AI 味流水线+朱雀 AI 率 ≤20% 检测门，20% 为作者个人体感未核验，12-17；@tianmuyei 真人感在关系不在毛孔雀斑、先代入再写词，观点型无对照数据，12-17；9 帖正文与时间戳均经 fxtwitter API 逐条直读核验，浏览器报告偏差已按原文纠正：Hugh96Mh 实为废片复盘 4 步而非光影/材质四分、gb9886 6 步与浏览器转述不符以原文为准、Lisitybop 原帖只有第 1 刀）；未收：@iskunzhenbai/@reel_vecina 同题 DeepSeek dsh-prose-standard 个人化玩法与早档 @bei351009016 条目重复，@Web3_XiaoHu98 介绍 Humanizer-zh 与库内老条目重复，@Lisitybop「砍 4 刀」原帖仅见第 1 刀、余 3 刀未核验不硬收，@prompt_xiaochao 单条通用改写提示词过薄；多组中英文关键词×Latest 人工按时间筛（未用 since 算子），登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：「AI味」「去AI味 提示词」「humanizer」「de-AI」四组未翻到 09:00 边界、「真人感 AI视频」组滚动跳跃中间可能漏帖，覆盖北京时间 09:00–约 15:00
